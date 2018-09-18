@@ -1,0 +1,20 @@
+This page outlines the steps included in the provided workflow. If you use the workflow for your analyses, please cite the original publications, and report the version numbers of the software you are using. 
+
+FastQC ([https://www.bioinformatics.babraham.ac.uk/projects/fastqc/](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/)) is used to perform quality control of the raw reads. Reads are then trimmed with TrimGalore! ([https://www.bioinformatics.babraham.ac.uk/projects/trim_galore/](https://www.bioinformatics.babraham.ac.uk/projects/trim_galore/)), with a quality cutoff of 20 and a minimal length of 20 bp. A quasi-mapping transcriptome index is generated using Salmon ([Patro et al., 2017](https://www.nature.com/articles/nmeth.4197)), which is also used to estimate transcript abundances, incorporating sequence and GC content bias. Estimated abundances and feature annotation information are imported into R using the tximeta package ([https://www.bioconductor.org/packages/tximeta/](https://www.bioconductor.org/packages/tximeta/)), which provides a wrapper around [tximport](https://www.bioconductor.org/packages/tximport/) ([Soneson et al., 2016](https://f1000research.com/articles/4-1521/)). In parallel, reads are mapped to the genome using STAR ([Dobin et al., 2013](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3530905/)), and bigWig files are created for visualization in genome browsers. The quasi-likelihood framework of [edgeR](https://www.bioconductor.org/packages/edgeR/) ([Robinson et al., 2010](https://www.ncbi.nlm.nih.gov/pubmed/19910308), [Lun et al., 2016](https://www.ncbi.nlm.nih.gov/pubmed/27008025)) is used to perform differential gene expression, accounting for differences in the average length of expressed transcripts between samples ([Soneson et al., 2016](https://f1000research.com/articles/4-1521/)). Differential transcript usage analysis is performed using [DRIMSeq](https://www.bioconductor.org/packages/DRIMSeq/) ([Nowicka and Robinson, 2016](https://f1000research.com/articles/5-1356/v2)). Finally, [MultiQC](http://multiqc.info/) ([Ewels et al., 2016](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5039924/)) is used to summarize the output of FastQC, TrimGalore!, Salmon and STAR, and a [SummarizedExperiment](https://bioconductor.org/packages/SingleCellExperiment/) object with gene-level quantifications, sample and feature annotations as well as differential expression results is exported and can be used for further downstream analysis or explored visually with packages such as [iSEE](https://bioconductor.org/packages/iSEE/) ([Rue-Albrecht et al., 2018](https://f1000research.com/articles/7-741/v1)). 
+
+## References
+Dobin A, Davis CA, Schlesinger F, Drenkow J, Zaleski C, Jha S, Batut P, Chaisson M, Gingeras T: STAR: ultrafast universal RNA-seq aligner. Bioinformatics. 29(1):15–21 (2013).
+
+Ewels P, Magnusson M, Lundin S, Käller M: MultiQC: summarize analysis results for multiple tools and samples in a single report. Bioinformatics 32(19):3047-3048 (2016).
+
+Lun AT, Chen Y, Smyth GK: It's DE-licious: A Recipe for Differential Expression Analyses of RNA-seq Experiments Using Quasi-Likelihood Methods in edgeR. Methods Mol Biol 1418:391-416 (2016).
+
+Nowicka M, Robinson MD: DRIMSeq: a Dirichlet-multinomial framework for multivariate count outcomes in genomics. F1000Research 5:1356 (2016).
+
+Patro R, Duggal G, Love MI, Irizarry RA, Kingsford C: Salmon provides fast and bias-aware quantification of transcript expression. Nature Methods 14:417–419 (2017).
+
+Robinson MD, McCarthy DJ, Smyth GK: edgeR: a Bioconductor package for differential expression analysis of digital gene expression data. Bioinformatics 26(1):139-140 (2010).
+
+Rue-Albrecht K, Marini F, Soneson C, Lun ATL: iSEE: Interactive SummarizedExperiment Explorer. F1000Research 7:741 (2018).
+
+Soneson C, Love MI, Robinson MD: Differential analyses for RNA-seq: transcript-level estimates improve gene-level inferences. F1000Research 4:1521 (2016).
