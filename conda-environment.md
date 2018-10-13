@@ -9,7 +9,9 @@ First, ensure that `conda` is available and, if necessary, add the channels `r`,
 
 Before running the workflow, activate the environment with 
 
-```source activate rnaseqworkflow``` 
+```conda activate rnaseqworkflow```
+
+(or `source activate rnaseqworkflow` for older versions of `conda`) 
 
 ## Updating the environment
 
