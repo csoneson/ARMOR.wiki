@@ -7,6 +7,18 @@ First, ensure that `conda` is available and, if necessary, add the channels `r`,
 
 ## Activating the environment
 
+Before running the workflow, activate the environment with 
+
+```source activate rnaseqworkflow``` 
+
 ## Updating the environment
+
+Note that after the environment has been created, it can be updated after editing `envs/environment.yaml`, in the case where new versions are needed, using 
+
+```conda env update -n rnaseqworkflow --file envs/environment.yaml```
+
+## Alternative
+Instead of manually activating a `conda` environment before running the workflow,
+Snakemake can do that for you if you run it with the parameter `--use-conda`. The rules in the Snakefile have a `conda` directive where the `envs/environment.yaml` file is specified. When executed with `--use-conda`, Snakemake will automatically create a `conda` environment from the `envs/environment.yaml` file and activate it before executing the corresponding rules (see section "Running the workflow").
 
 ## Troubleshooting
