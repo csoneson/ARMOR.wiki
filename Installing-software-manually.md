@@ -1,4 +1,4 @@
-- If you don't want to use `conda`, make sure that all necessary software is installed. The following software is used by the workflow:
+If you don't want to use `conda`, you have to make sure that all necessary software is installed and available in the path. The following software is used by the workflow:
 	- [R](https://www.r-project.org/)
 	- [Salmon](https://combine-lab.github.io/salmon/)
 	- [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
@@ -9,7 +9,8 @@
 	- [MultiQC](http://multiqc.info/)
 	- [bedtools](http://bedtools.readthedocs.io/en/latest/)
 	- bedGraphToBigWig (select your operating system from [this page](http://hgdownload.soe.ucsc.edu/admin/exe/) and download the executable)
-- Make sure that all necessary R packages are installed. The workflow uses the following packages:
+
+You also need to make sure that all necessary R packages are installed. The workflow uses the following packages:
 	- [Biostrings](https://bioconductor.org/packages/release/bioc/html/Biostrings.html)
 	- [tximport](http://bioconductor.org/packages/release/bioc/html/tximport.html)
 	- [tximeta](https://github.com/mikelove/tximeta)
