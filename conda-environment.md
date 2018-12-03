@@ -1,6 +1,6 @@
-All software packages required by the workflow can be installed in a [`conda`](https://conda.io/docs/) environment, using the provided environment file ([envs/environment.yaml](https://github.com/csoneson/rnaseqworkflow/blob/master/envs/environment.yaml)). 
+All software packages required by the workflow can be installed in [`conda`](https://conda.io/docs/) environments, using the provided environment files ([envs/environment.yaml](https://github.com/csoneson/rnaseqworkflow/blob/master/envs/environment.yaml) and [envs/environment_R.yaml](https://github.com/csoneson/rnaseqworkflow/blob/master/envs/environment_R.yaml)). 
 
-By default, will get the latest version of the packages. If specific versions are wanted, and for reproducibility, define version numbers in the `environment.yaml` file.
+The [envs/environment.yaml](https://github.com/csoneson/rnaseqworkflow/blob/master/envs/environment.yaml) file contains version numbers of all the required software, reflecting the combination of software versions with which the workflow has been tested. In order to install and use a newer version of any of the software packages, modify the environment file accordingly. 
 
 ## Setting up the environment
 
@@ -8,23 +8,22 @@ First, ensure that `conda` is available and, if necessary, add the channels `r`,
 
 ```conda env create -n rnaseqworkflow --file envs/environment.yaml``` 
 
-## Activating the environment
-
-Before running the workflow, activate the environment with 
-
-```conda activate rnaseqworkflow```
-
-(or `source activate rnaseqworkflow` for older versions of `conda`) 
-
 ## Updating the environment
 
 After the environment has been created, it can be updated after editing `envs/environment.yaml`, in the case where new versions are needed, using 
 
 ```conda env update -n rnaseqworkflow --file envs/environment.yaml```
 
-## Activating the environment separately for each rule
+## Running the workflow
 
-Instead of manually activating the `conda` environment before running the workflow,
-Snakemake can do that for you if you invoke it with the parameter `--use-conda`. All rules in the Snakefile have a `conda` directive where the `envs/environment.yaml` file is specified. When executed with `--use-conda`, Snakemake will automatically create a `conda` environment from the `envs/environment.yaml` file and activate it before executing the corresponding rules (see section "Running the workflow"). This approach can be useful if you want to use different `conda` environments for different rules, or run some rules outside of the `conda` environment (in that case, replace or remove the `conda` directive for the corresponding rules).
+We recommend to run the workflow by invoking `Snakemake` with the argument `--use-conda`. This will automatically activate the appropriate `conda` environment for each rule. 
+
+## Using a system R installation
+
+In some situations (notably, on OS X operating systems), installing packages inside `conda` R installations is difficult. In these cases, a system R installation can be used instead. To do so, perform the following steps:
+- Change the values of the `useCondaR` variable in the `config.yaml` to `False`.
+- Set the path to the system R binary in the `Rbin` variable in `config.yaml`.
+- Set the path to the desired R library in the `.Renviron` file. This can be an existing library directory, or an empty directory.
+- In case the library directory defined in the previous step does not exist, create it.
 
 ## Troubleshooting
