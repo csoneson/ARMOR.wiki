@@ -11,16 +11,16 @@ If you don't want to use `conda`, you have to make sure that all necessary softw
 - bedGraphToBigWig (select your operating system from [this page](http://hgdownload.soe.ucsc.edu/admin/exe/) and download the executable)
 
 You also need to make sure that all necessary R packages are installed. The workflow uses the following packages:
-- [Biostrings](https://bioconductor.org/packages/release/bioc/html/Biostrings.html)
-- [tximport](http://bioconductor.org/packages/release/bioc/html/tximport.html)
-- [tximeta](https://github.com/mikelove/tximeta)
-- [limma](http://bioconductor.org/packages/release/bioc/html/limma.html)
-- [edgeR](https://bioconductor.org/packages/release/bioc/html/edgeR.html)
+- [Biostrings](http://bioconductor.org/packages/Biostrings/)
+- [tximport](http://bioconductor.org/packages/tximport/)
+- [tximeta](http://bioconductor.org/packages/tximeta/)
+- [limma](http://bioconductor.org/packages/limma/)
+- [edgeR](http://bioconductor.org/packages/edgeR/)
 - [reshape2](https://cran.r-project.org/web/packages/reshape2/index.html)
 - [tibble](https://cran.r-project.org/web/packages/tibble/index.html)
 - [dplyr](https://cran.r-project.org/web/packages/dplyr/index.html)
 - [ggplot2](https://cran.r-project.org/web/packages/ggplot2/index.html)
 - [tidyr](https://cran.r-project.org/web/packages/tidyr/index.html)
-- [rtracklayer](http://bioconductor.org/packages/release/bioc/html/rtracklayer.html)
-- [DRIMSeq](http://bioconductor.org/packages/release/bioc/html/DRIMSeq.html) (optional)
+- [rtracklayer](http://bioconductor.org/packages/rtracklayer/)
+- [DRIMSeq](http://bioconductor.org/packages/DRIMSeq/) (optional)
 
