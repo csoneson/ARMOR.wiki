@@ -2,21 +2,11 @@ All software packages required by the workflow can be installed in [`conda`](htt
 
 The [envs/environment.yaml](https://github.com/csoneson/rnaseqworkflow/blob/master/envs/environment.yaml) file contains version numbers of all the required software, reflecting the combination of software versions with which the workflow has been tested. In order to install and use a newer version of any of the software packages, modify the environment file accordingly. 
 
-## Setting up the environment
-
-First, ensure that `conda` is available and, if necessary, add the channels `r`, `conda-forge` and `bioconda` (see e.g. [here](https://bioconda.github.io/)). Then, to create an environment named `rnaseqworkflow`, do
-
-```conda env create -n rnaseqworkflow --file envs/environment.yaml``` 
-
-## Updating the environment
-
-After the environment has been created, it can be updated after editing `envs/environment.yaml`, in the case where new versions are needed, using 
-
-```conda env update -n rnaseqworkflow --file envs/environment.yaml```
-
 ## Running the workflow
 
-We recommend to run the workflow by invoking `Snakemake` with the argument `--use-conda`. This will automatically activate the appropriate `conda` environment for each rule. 
+First, ensure that `conda` is available and, if necessary, add the channels `r`, `conda-forge` and `bioconda` (see e.g. [here](https://bioconda.github.io/)). 
+
+We recommend to run the workflow by invoking `Snakemake` with the argument `--use-conda`. This will automatically create and activate the appropriate `conda` environment for each rule. 
 
 ## Using a system R installation
 
