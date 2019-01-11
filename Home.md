@@ -23,6 +23,7 @@ To use the RNA-seq workflow on your own data, first clone this repository to you
 -  Add the readlength for your RNA-seq reads to `config.yaml`.
 -  Add a "group variable" to `config.yaml`. This will be used to color the samples in downstream visualizations, and should correspond to one of the column names in the metadata text file.
 -  Set the maximal number of cores to use for the tools that support multi-threading.
+-  Set the variables "run_trimming" and/or "run_STAR" to `False` in `config.yaml`, if read trimming and/or STAR alignment is not required.
 
 ##### Include paths to software in `envs/environment.yaml`
 
