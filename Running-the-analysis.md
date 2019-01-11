@@ -1,4 +1,4 @@
-If all the instructions above have been followed, and you have all necessary software in your path or an active `conda` environment, the workflow can be run from the command line by simply typing 
+If all the instructions above have been followed the workflow can be run from the command line by simply typing 
 
 ```snakemake --use-conda```
 
