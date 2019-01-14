@@ -15,4 +15,7 @@ The configuration file (`config.yaml`) contains all the paths to input, output a
 -  Set the maximal number of cores to use for the tools that support multi-threading.
 - Set the paths to the input FASTQ files
 - Set the path to the output directory. If you want the output in the current directory, set this to "."
-- Set the variables "run_trimming" and/or "run_STAR" to `False`, if read trimming and/or STAR alignment is not required.
+- Set any of the following variables to "False" if the corresponding step is not required:
+  - "run_trimming": Adapter and quality trimming with TrimGalore
+  - "run_STAR": Genome mapping with STAR, BAM file indexing and conversion to bigWig format
+  - "run_DRIMSeq": Differential transcript usage analysis with DRIMSeq
