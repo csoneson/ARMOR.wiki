@@ -25,7 +25,7 @@ To use the RNA-seq workflow on your own data, follow the steps outlined below ca
 1. [Run the analysis](https://github.com/csoneson/rnaseqworkflow/wiki/Running-the-analysis)
 
 ## Testing the setup
-See [Run the analysis](https://github.com/csoneson/rnaseqworkflow/wiki/Testing-the-setup)
+See [Testing the setup](https://github.com/csoneson/rnaseqworkflow/wiki/Testing-the-setup)
 
 ## Checking software versions
 
