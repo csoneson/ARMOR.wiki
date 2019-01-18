@@ -1,4 +1,3 @@
-## Visualizing results with `iSEE`
 
 The output file of the workflow (`output/outputR/shiny_sce.rds`) can be directly used as input to the [`iSEE`](https://bioconductor.org/packages/release/bioc/html/iSEE.html) package in order to generate a shiny application where the results can be viewed. After installing `iSEE`, the following code will start a shiny application where you can browse the results:
 
