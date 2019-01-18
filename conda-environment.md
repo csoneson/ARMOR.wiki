@@ -6,7 +6,9 @@ The [envs/environment.yaml](https://github.com/csoneson/rnaseqworkflow/blob/mast
 
 First, ensure that `conda` is available and, if necessary, add the channels `r`, `conda-forge` and `bioconda` (see e.g. [here](https://bioconda.github.io/)). 
 
-We recommend to run the workflow by invoking `Snakemake` with the argument `--use-conda`. This will automatically create and activate the appropriate `conda` environment for each rule. 
+Also make sure Snakemake is installed. you can use `conda install -c bioconda -c conda-forge snakemake` or make a global installation as described [here](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html) 
+
+We recommend to run the workflow by invoking `snakemake` with the argument `--use-conda`. This will automatically create and activate the appropriate `conda` environment for each rule. 
 
 ## Using a system R installation
 
