@@ -8,7 +8,7 @@ First, ensure that `conda` is available and, if necessary, add the channels `r`,
 
 Also make sure Snakemake is installed. You can use `conda install -c bioconda -c conda-forge snakemake` or do a global installation as described [here](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html). 
 
-We recommend to run the workflow by invoking `snakemake` with the argument `--use-conda`. This will automatically create and activate the appropriate `conda` environment for each rule. 
+We recommend to run the workflow by invoking `snakemake` with the argument `--use-conda`. This will automatically create and activate the appropriate `conda` environment for each rule (see [Running the analysis](https://github.com/csoneson/rnaseqworkflow/wiki/Running-the-analysis) for more details).
 
 ## Using a system R installation
 
