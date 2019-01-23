@@ -1,4 +1,4 @@
-# cool-name RNA-seq workflow
+# ARMOR RNA-seq workflow
 
 ![](https://github.com/csoneson/rnaseqworkflow/blob/diagram/dag_nice3.png)
 
