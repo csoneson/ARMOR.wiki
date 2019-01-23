@@ -1,4 +1,4 @@
-* [Home](https://github.com/csoneson/rnaseqworkflow/wiki/Home)
+[Home](https://github.com/csoneson/rnaseqworkflow/wiki/Home)
 * [01-Preparing the input files](https://github.com/csoneson/rnaseqworkflow/wiki/01-Preparing-the-input-files)
 * [02-Conda environment](https://github.com/csoneson/rnaseqworkflow/wiki/02-Conda-environment)
 * [03-Installing software manually](https://github.com/csoneson/rnaseqworkflow/wiki/03-Installing-software-manually)
