@@ -4,7 +4,7 @@
 This is a graph of the ARMOR (**A**utomated **R**eproducible **MO**dular **R**NA-seq) workflow. It shows all the steps in the workflow: Blue circles are rules run in `R`, orange circles from software called as shell commands. Dashed lines and light-colored circles are optional rules, controlled in `config.yaml`.
 
 ## Using the ARMOR workflow
-To use the ARMOR workflow on your own data, follow the steps outlined below carefully
+To use the ARMOR workflow on your own data, follow the steps outlined below carefully.
 
 1. Clone this repository to your local machine and set the working directory to the cloned repository: 
 	```
