@@ -1,6 +1,6 @@
 # ARMOR RNA-seq workflow
 
-![](https://github.com/csoneson/rnaseqworkflow/blob/diagram/dag_nice3.png)
+![](https://github.com/csoneson/rnaseqworkflow/blob/diagram/dag_nice4.png)
 
 ## Using the RNA-seq workflow
 To use the RNA-seq workflow on your own data, follow the steps outlined below carefully
