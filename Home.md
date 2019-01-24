@@ -1,4 +1,4 @@
-# ARMOR RNA-seq workflow
+# ARMOR workflow
 
 ![](https://github.com/csoneson/rnaseqworkflow/blob/diagram/dag_nice4.png)
 
