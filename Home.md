@@ -8,28 +8,28 @@ To use the ARMOR workflow on your own data, follow the steps outlined below care
 
 1. Clone this repository to your local machine and set the working directory to the cloned repository: 
 	```
-	git clone https://github.com/csoneson/rnaseqworkflow.git
-	cd rnaseqworkflow
+	git clone https://github.com/csoneson/ARMOR.git
+	cd ARMOR
 	```
-1. [Prepare the input files (FASTQ files and a metadata file)](https://github.com/csoneson/rnaseqworkflow/wiki/01-Preparing-the-input-files)
+1. [Prepare the input files (FASTQ files and a metadata file)](https://github.com/csoneson/ARMOR/wiki/01-Preparing-the-input-files)
 
 1. Make sure that all the necessary software is available. This can be done in two ways:
 
-	a. [Set up and activate a `conda` environment](https://github.com/csoneson/rnaseqworkflow/wiki/02-Conda-environment)
+	a. [Set up and activate a `conda` environment](https://github.com/csoneson/ARMOR/wiki/02-Conda-environment)
 	
-	b. [Install software manually](https://github.com/csoneson/rnaseqworkflow/wiki/03-Installing-software-manually)
+	b. [Install software manually](https://github.com/csoneson/ARMOR/wiki/03-Installing-software-manually)
 
-1. [Prepare the configuration file (`config.yaml`)](https://github.com/csoneson/rnaseqworkflow/wiki/05-The-config.yaml-configuration-file)
+1. [Prepare the configuration file (`config.yaml`)](https://github.com/csoneson/ARMOR/wiki/05-The-config.yaml-configuration-file)
 
-1. [Set up the proper experimental design and contrast(s) for differential expression analysis](https://github.com/csoneson/rnaseqworkflow/wiki/06-Setting-up-the-DGE-analysis)
+1. [Set up the proper experimental design and contrast(s) for differential expression analysis](https://github.com/csoneson/ARMOR/wiki/06-Setting-up-the-DGE-analysis)
 
-1. [Run the analysis](https://github.com/csoneson/rnaseqworkflow/wiki/07-Running-the-analysis)
+1. [Run the analysis](https://github.com/csoneson/ARMOR/wiki/07-Running-the-analysis)
 
-1. [Visualizing results with `iSEE`](https://github.com/csoneson/rnaseqworkflow/wiki/09-Visualizing-results-with-iSEE)
+1. [Visualizing results with `iSEE`](https://github.com/csoneson/ARMOR/wiki/09-Visualizing-results-with-iSEE)
 
 ## Testing the setup
-We provide a small example data set that you can use to test your setup: See [Testing the setup](https://github.com/csoneson/rnaseqworkflow/wiki/04-Testing-the-setup).
+We provide a small example data set that you can use to test your setup: See [Testing the setup](https://github.com/csoneson/ARMOR/wiki/04-Testing-the-setup).
 
 ## Interactive R sessions
 
-Note that this repository includes an `.Renviron` file which is used to automatically configure R on startup. This is useful when you have an active conda environment and you want to explore your data in an interactive R session (started in the rnaseqworkflow directory). The `.Renviron` file removes any user specific library paths on startup, ensuring that you will only have access to R packages that are installed in the active conda environment.
+Note that this repository includes an `.Renviron` file which is used to automatically configure R on startup. This is useful when you have an active conda environment and you want to explore your data in an interactive R session (started in the `ARMOR` directory). The `.Renviron` file removes any user specific library paths on startup, ensuring that you will only have access to R packages that are installed in the active conda environment.
