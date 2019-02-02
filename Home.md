@@ -1,6 +1,6 @@
 # ARMOR workflow
 
-![](https://github.com/csoneson/rnaseqworkflow/blob/master/dag_nice4.png)
+![](https://github.com/csoneson/rnaseqworkflow/blob/master/img/dag_nice4.png)
 This is a graph of the ARMOR (**A**utomated **R**eproducible **MO**dular **R**NA-seq) workflow. It shows all the steps in the workflow: Blue circles are rules run in `R`, orange circles from software called as shell commands. Dashed lines and light-colored circles are optional rules, controlled in `config.yaml`.
 
 ## Using the ARMOR workflow
