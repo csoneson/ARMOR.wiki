@@ -25,7 +25,7 @@ To use the ARMOR workflow on your own data, follow the steps outlined below care
 
 1. [Run the analysis](https://github.com/csoneson/ARMOR/wiki/07-Running-the-analysis)
 
-1. [Visualizing results with `iSEE`](https://github.com/csoneson/ARMOR/wiki/09-Visualizing-results-with-iSEE)
+1. [Visualize results with `iSEE`](https://github.com/csoneson/ARMOR/wiki/09-Visualizing-results-with-iSEE)
 
 ## Testing the setup
 We provide a small example data set that you can use to test your setup: See [Testing the setup](https://github.com/csoneson/ARMOR/wiki/04-Testing-the-setup).
