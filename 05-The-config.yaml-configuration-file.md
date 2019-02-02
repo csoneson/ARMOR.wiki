@@ -22,10 +22,10 @@ Add paths to reference files. Note that you will also have to add desired paths 
 
 4. Set the path to a folder containing gzipped FASTQ files
 
-5. Set the path to the output directory. If you want the output in the current directory, set this to "."
+5. Set the path to the output directory. If you want the output in the current directory, set this to `"."`
 
 6. Optional rules:
-Set any of the following variables to "False" if the corresponding step is not required:
-  - "run_trimming": Adapter and quality trimming with TrimGalore
-  - "run_STAR": Genome mapping with STAR, BAM file indexing and conversion to bigWig format
-  - "run_DRIMSeq": Differential transcript usage analysis with DRIMSeq
+Set any of the following variables to `False` if the corresponding step is not required:
+  - `run_trimming`: Adapter and quality trimming with TrimGalore
+  - `run_STAR`: Genome mapping with STAR, BAM file indexing and conversion to bigWig format
+  - `run_DRIMSeq`: Differential transcript usage analysis with DRIMSeq
