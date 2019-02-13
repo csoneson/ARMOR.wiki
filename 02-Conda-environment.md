@@ -16,7 +16,7 @@ The workflow contains two rules to check the versions of the software that has b
 
 ## Using a system R installation
 
-In some situations (notably, on OS X operating systems), installing packages inside `conda` R installations is difficult. In these cases, a system R installation can be used instead. To do so, perform the following steps:
+In some situations (notably, on OS X operating systems), installing packages inside `conda` R is difficult. In these cases, a system R installation can be used instead. To do so, perform the following steps:
 - Change the values of the `useCondaR` variable in the [`config.yaml`](https://github.com/csoneson/ARMOR/blob/39b32c3fae8e17dfd89ccf8c3a8c9cb99f939088/config.yaml#L74) to `False`.
 - Set the path to the system R binary in the `Rbin` variable in [`config.yaml`](https://github.com/csoneson/ARMOR/blob/39b32c3fae8e17dfd89ccf8c3a8c9cb99f939088/config.yaml#L75).
 - Set the path to the desired R library in the `.Renviron` file. This can be an existing library directory, or an empty directory.
