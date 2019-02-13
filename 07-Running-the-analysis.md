@@ -10,7 +10,7 @@ If you want to use multiple cores, just do
 
 ```snakemake --use-conda --cores 12```
 
-## Run by creating an environment
+## Run by manually creating a `conda` environment
 
 Similar to the above, you can manually create the environment by typing
 
