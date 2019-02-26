@@ -1,14 +1,18 @@
 All software packages required by the workflow can be installed in [`conda`](https://conda.io/docs/) environments, using the provided environment files ([envs/environment.yaml](https://github.com/csoneson/ARMOR/blob/master/envs/environment.yaml) and [envs/environment_R.yaml](https://github.com/csoneson/ARMOR/blob/master/envs/environment_R.yaml)). 
 
-The [envs/environment.yaml](https://github.com/csoneson/ARMOR/blob/master/envs/environment.yaml) file contains version numbers of all the required software, reflecting the combination of software versions with which the workflow has been tested. In order to install and use a newer version of any of the software packages, modify the version numbers in the environment file accordingly. 
+The environment files contain version numbers of all the required software, reflecting the combination of software versions with which the workflow has been tested. In order to install and use a newer version of any of the software packages, modify the version numbers in the environment file accordingly. 
 
-## Running the workflow
+## Setting up the `conda` environments
 
 First, ensure that `conda` is available and, if necessary, add the channels `r`, `conda-forge` and `bioconda` (see e.g. [here](https://bioconda.github.io/)). 
 
 Also make sure Snakemake is installed. You can use `conda install -c bioconda -c conda-forge snakemake` or do a global installation as described [here](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html). 
 
-We recommend to run the workflow by invoking `snakemake` with the argument `--use-conda`. This will automatically create and activate the appropriate `conda` environment for each rule (see [Running the analysis](https://github.com/csoneson/ARMOR/wiki/07-Running-the-analysis) for more details).
+The `setup` Snakemake rule can be used to create the required `conda` environments and install the necessary R packages:
+
+```
+snakemake --use-conda setup
+```
 
 ## Checking software versions
 
