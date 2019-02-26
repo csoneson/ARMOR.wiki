@@ -30,6 +30,3 @@ To use the ARMOR workflow on your own data, follow the steps outlined below care
 ## Testing the setup
 We provide a small example data set that you can use to test your setup: See [Testing the setup](https://github.com/csoneson/ARMOR/wiki/04-Testing-the-setup).
 
-## Interactive R sessions
-
-Note that this repository includes an `.Renviron` file which is used to automatically configure R on startup. This is useful when you have an active conda environment and you want to explore your data in an interactive R session (started in the `ARMOR` directory). The `.Renviron` file removes any user specific library paths on startup, ensuring that you will only have access to R packages that are installed in the active conda environment.
