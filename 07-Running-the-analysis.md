@@ -1,6 +1,6 @@
 ## Run with `--use-conda`
 
-If all the paths and individual configurations are defined in the `config.yaml` file (see [configuration](https://github.com/csoneson/ARMOR/wiki/05-The-config.yaml-configuration-file)) and `conda` is available (see [conda environment](https://github.com/csoneson/ARMOR/wiki/02-Conda-environment)), the workflow can be run from the command line by simply typing 
+If all the paths and individual configurations are defined in the `config.yaml` file (see [configuration](https://github.com/csoneson/ARMOR/wiki/02-The-config.yaml-configuration-file)) and `conda` is available (see [conda environment](https://github.com/csoneson/ARMOR/wiki/03-Conda-environment)), the workflow can be run from the command line by simply typing 
 
 ```snakemake --use-conda```
 
