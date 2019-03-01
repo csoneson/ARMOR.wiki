@@ -12,7 +12,7 @@ If you want to use multiple cores, just do
 
 ## Run by manually creating a `conda` environment
 
-If you would like to use your own R installation (see [conda environment - Using a system R installation](https://github.com/csoneson/ARMOR/wiki/02-Conda-environment), but still use `conda` to run all the pre-processing steps, you can manually create a conda environment
+You can use your own R installation (see [conda environment - Using a system R installation](https://github.com/csoneson/ARMOR/wiki/03-Conda-environment)) in combination with a manually created conda environment to run all the pre-processing steps. This might be useful if you are planning to analyze multiple datasets, because the installation of the required R packages in the R `conda` environment takes a long time. You can manually create a conda environment with
 
 ```conda env create --name myenv --file envs/environment.yaml```
 
@@ -20,7 +20,7 @@ And activate it with
 
 ```source activate myenv``` 
 
-From within the environment (`myenv`) run `snakemake --use-conda`. Make sure you are in the environment with `conda info --envs`. To exit the environment use `source deactivate`.
+From within the environment (`myenv`) run the pipeline with `snakemake`. Make sure you are in the environment with `conda info --envs`. To exit the environment use `source deactivate`.
 
 For more details on managing environments see [here](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html).
 
