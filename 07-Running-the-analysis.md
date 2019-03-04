@@ -12,7 +12,7 @@ If you want to use multiple cores, just do
 
 ## Run by manually creating a `conda` environment
 
-After setting up your `conda` envirionment and system R installation (as described [here](https://github.com/csoneson/ARMOR/wiki/03-Managing-software)), from within the environment run the pipeline with `snakemake`.
+After setting up your `conda` envirionment and system R installation (as described [here](https://github.com/csoneson/ARMOR/wiki/03-Managing-software)), from within the environment run the pipeline with `snakemake`. For multiple cores use `snakemake --cores 12`
 
 ## Run by specifying path to `Snakefile`
 
