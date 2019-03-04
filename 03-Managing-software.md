@@ -4,6 +4,8 @@ The environment files contain version numbers of all the required software, refl
 
 You can manage the software in the following **3** different ways:
 
+![](https://github.com/csoneson/ARMOR/blob/master/img/run_modes_ARMOR.png)
+
 ## 1. Using `conda` to install software (recommended)
 
 First, ensure that `conda` is available and, if necessary, add the channels `r`, `conda-forge` and `bioconda` (see e.g. [here](https://bioconda.github.io/)). 
