@@ -22,6 +22,6 @@ Where `workdir` is the directory of the `Snakefile`
 
 ## Run without conda
 
-In case you have all the necessary software in your path (see [software](https://github.com/csoneson/ARMOR/wiki/03-Installing-software-manually)) and you don't want to use `conda`, simply run the workflow without the `--use-conda` parameter:
+In case you have all the necessary software in your path (see [here](https://github.com/csoneson/ARMOR/wiki/03-Managing-software)) and you don't want to use `conda`, simply run the workflow without the `--use-conda` parameter:
 
 ```snakemake```
