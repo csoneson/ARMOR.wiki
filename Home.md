@@ -13,13 +13,13 @@ To use the ARMOR workflow on your own data, follow the steps outlined below care
 	```
 1. [Prepare the input files (FASTQ files and a metadata file)](https://github.com/csoneson/ARMOR/wiki/01-Preparing-the-input-files)
 
-1. [Prepare the configuration file (`config.yaml`)](https://github.com/csoneson/ARMOR/wiki/05-The-config.yaml-configuration-file)
+1. [Prepare the configuration file (`config.yaml`)](https://github.com/csoneson/ARMOR/wiki/02-The-config.yaml-configuration-file)
 
 1. Make sure that all the necessary software is available. This can be done in two ways:
 
-	a. [Set up and activate a `conda` environment](https://github.com/csoneson/ARMOR/wiki/02-Conda-environment)
+	a. [Set up and activate a `conda` environment](https://github.com/csoneson/ARMOR/wiki/03-Managing-software)
 	
-	b. [Install software manually](https://github.com/csoneson/ARMOR/wiki/03-Installing-software-manually)
+	b. [Install software manually](https://github.com/csoneson/ARMOR/wiki/https://github.com/csoneson/ARMOR/wiki/04-Installing-software-manually)
 
 1. [Set up the proper experimental design and contrast(s) for differential expression analysis](https://github.com/csoneson/ARMOR/wiki/06-Setting-up-the-DGE-analysis)
 
