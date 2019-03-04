@@ -40,7 +40,7 @@ In some situations (notably, on OS X operating systems), installing packages ins
 - Set the path to the desired R library in the `.Renviron` file. This can be an existing library directory, or an empty directory.
 - In case the library directory defined in the previous step does not exist, create it.
 
-**NOTE**: This option can be implemented in either of the 3 run-modes, but is necessary for run-mode 2.
+**NOTE**: You can use your own R with either of the 3 run-modes, but is necessary for run-mode 2.
 
 
 ## 3. Installing software manually
