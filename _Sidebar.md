@@ -1,7 +1,7 @@
 [Home](https://github.com/csoneson/ARMOR/wiki/Home)
 * [01-Preparing the input files](https://github.com/csoneson/ARMOR/wiki/01-Preparing-the-input-files)
 * [02-The config.yaml configuration file](https://github.com/csoneson/ARMOR/wiki/02-The-config.yaml-configuration-file)
-* [03-Conda environment](https://github.com/csoneson/ARMOR/wiki/03-Managing-software)
+* [03-Managing software](https://github.com/csoneson/ARMOR/wiki/03-Managing-software)
 * [04-Installing software manually](https://github.com/csoneson/ARMOR/wiki/04-Installing-software-manually)
 * [05-Testing the setup](https://github.com/csoneson/ARMOR/wiki/05-Testing-the-setup)
 * [06-Setting up the DGE analysis](https://github.com/csoneson/ARMOR/wiki/06-Setting-up-the-DGE-analysis)
