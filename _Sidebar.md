@@ -9,3 +9,4 @@
 * [08-Expected output](https://github.com/csoneson/ARMOR/wiki/08-Expected-output)
 * [09-Visualizing results with iSEE](https://github.com/csoneson/ARMOR/wiki/09-Visualizing-results-with-iSEE)
 * [10-Method description](https://github.com/csoneson/ARMOR/wiki/10-Method-description)
+* [11-Managing multiple projects](https://github.com/csoneson/ARMOR/wiki/11-Managing-multiple-projects)
