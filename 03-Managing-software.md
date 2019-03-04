@@ -2,7 +2,7 @@ All software packages required by the workflow can be installed in [`conda`](htt
 
 The environment files contain version numbers of all the required software, reflecting the combination of software versions with which the workflow has been tested. In order to install and use a newer version of any of the software packages, modify the version numbers in the environment file accordingly. 
 
-You can manage the software in the following different ways:
+You can manage the software in the following **3** different ways:
 
 ## 1. Using `conda` to install software (recommended)
 
