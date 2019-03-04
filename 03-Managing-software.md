@@ -26,7 +26,7 @@ After configuring your system R as described below, from within the environment 
 
 ```snakemake setup``` 
 
-Make sure you are *in* the environment with `conda info --envs`. To exit the environment use `source deactivate`.
+Make sure you are **in** the environment with `conda info --envs`. To exit the environment use `source deactivate`.
 
 For more details on managing environments see [here](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html).
 
