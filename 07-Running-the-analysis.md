@@ -16,7 +16,7 @@ After setting up your `conda` envirionment and system R installation (as describ
 
 ## Run by specifying path to `Snakefile`
 
-```snakemake -s <path-to-Snakefile> -d <workdir>```
+```snakemake --use-conda -s <path-to-Snakefile> -d <workdir>```
 
 Where `workdir` is the directory of the `Snakefile`
 
