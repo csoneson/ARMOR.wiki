@@ -24,7 +24,7 @@ And activate it with
 
 ```source activate myenv``` 
 
-After configuring your system R as described below, from within the environment (`myenv`) install the required R packages with
+After configuring your system R as described below (**needed for this run-mode**), from within the environment (`myenv`) install the required R packages with
 
 ```snakemake setup``` 
 
@@ -32,13 +32,16 @@ Make sure you are **in** the environment with `conda info --envs`. To exit the e
 
 For more details on managing environments see [here](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html).
 
-## 3. Using a system R installation
+## Using a system R installation
 
 In some situations (notably, on OS X operating systems), installing packages inside `conda` R is difficult. In these cases, a system R installation can be used instead. To do so, perform the following steps:
 - Change the values of the `useCondaR` variable in the [`config.yaml`](https://github.com/csoneson/ARMOR/blob/39b32c3fae8e17dfd89ccf8c3a8c9cb99f939088/config.yaml#L74) to `False`.
 - Set the path to the system R binary in the `Rbin` variable in [`config.yaml`](https://github.com/csoneson/ARMOR/blob/39b32c3fae8e17dfd89ccf8c3a8c9cb99f939088/config.yaml#L75).
 - Set the path to the desired R library in the `.Renviron` file. This can be an existing library directory, or an empty directory.
 - In case the library directory defined in the previous step does not exist, create it.
+
+**NOTE**: This option can be implemented in either of the 3 run-modes, but is necessary for run-mode 2.
+
 
 ## 3. Installing software manually
 
