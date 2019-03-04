@@ -10,15 +10,17 @@ If you want to use multiple cores, just do
 
 ```snakemake --use-conda --cores 12```
 
-## Run by manually creating a `conda` environment
+## Run from a different directory
 
-After setting up your `conda` envirionment and system R installation (as described [here](https://github.com/csoneson/ARMOR/wiki/03-Managing-software)), from within the environment run the pipeline with `snakemake`. For multiple cores use `snakemake --cores 12`
-
-## Run by specifying path to `Snakefile`
+To run the workflow outside of the folder containing the `Snakefile` (and all the scripts), specify the `Snakefile` path, and the path to the folder containing this file 
 
 ```snakemake --use-conda -s <path-to-Snakefile> -d <workdir>```
 
 Where `workdir` is the directory of the `Snakefile`
+
+## Run by manually creating a `conda` environment
+
+After setting up your `conda` envirionment and system R installation (as described [here](https://github.com/csoneson/ARMOR/wiki/03-Managing-software)), from within the environment run the pipeline with `snakemake`. For multiple cores use `snakemake --cores 12`
 
 ## Run without conda
 
