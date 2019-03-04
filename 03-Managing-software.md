@@ -2,7 +2,9 @@ All software packages required by the workflow can be installed in [`conda`](htt
 
 The environment files contain version numbers of all the required software, reflecting the combination of software versions with which the workflow has been tested. In order to install and use a newer version of any of the software packages, modify the version numbers in the environment file accordingly. 
 
-## Using `conda` to install software (recommended)
+You can manage the software in the following different ways:
+
+## 1. Using `conda` to install software (recommended)
 
 First, ensure that `conda` is available and, if necessary, add the channels `r`, `conda-forge` and `bioconda` (see e.g. [here](https://bioconda.github.io/)). 
 
@@ -12,7 +14,7 @@ The `setup` Snakemake rule can be used to create the required `conda` environmen
 
 ```snakemake --use-conda setup```
 
-## Creating a `conda` environment
+## 2. Creating a `conda` environment
 
 You can use your own R installation (see below) in combination with a manually created conda environment to run all the pre-processing steps. This might be useful if you are planning to analyze multiple datasets, because the installation of the required R packages in the R `conda` environment takes a long time. You can manually create a conda environment with
 
@@ -30,7 +32,7 @@ Make sure you are **in** the environment with `conda info --envs`. To exit the e
 
 For more details on managing environments see [here](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html).
 
-## Using a system R installation
+### 2.a. Using a system R installation
 
 In some situations (notably, on OS X operating systems), installing packages inside `conda` R is difficult. In these cases, a system R installation can be used instead. To do so, perform the following steps:
 - Change the values of the `useCondaR` variable in the [`config.yaml`](https://github.com/csoneson/ARMOR/blob/39b32c3fae8e17dfd89ccf8c3a8c9cb99f939088/config.yaml#L74) to `False`.
@@ -38,7 +40,7 @@ In some situations (notably, on OS X operating systems), installing packages ins
 - Set the path to the desired R library in the `.Renviron` file. This can be an existing library directory, or an empty directory.
 - In case the library directory defined in the previous step does not exist, create it.
 
-## Installing software manually
+## 3. Installing software manually
 
 If you don't want to use `conda`, you have to make sure that all necessary software is installed and available in the path. The following software is used by the workflow:
 
