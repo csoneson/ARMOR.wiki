@@ -10,9 +10,7 @@ Also make sure Snakemake is installed. You can use `conda install -c bioconda -c
 
 The `setup` Snakemake rule can be used to create the required `conda` environments and install the necessary R packages:
 
-```
-snakemake --use-conda setup
-```
+```snakemake --use-conda setup```
 
 ## Creating a `conda` environment
 
