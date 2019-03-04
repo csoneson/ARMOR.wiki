@@ -32,7 +32,7 @@ Make sure you are **in** the environment with `conda info --envs`. To exit the e
 
 For more details on managing environments see [here](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html).
 
-### 2.a. Using a system R installation
+## 3. Using a system R installation + any of the above
 
 In some situations (notably, on OS X operating systems), installing packages inside `conda` R is difficult. In these cases, a system R installation can be used instead. To do so, perform the following steps:
 - Change the values of the `useCondaR` variable in the [`config.yaml`](https://github.com/csoneson/ARMOR/blob/39b32c3fae8e17dfd89ccf8c3a8c9cb99f939088/config.yaml#L74) to `False`.
