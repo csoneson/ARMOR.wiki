@@ -16,6 +16,22 @@ snakemake --use-conda setup
 
 ## Creating a `conda` environment
 
+You can use your own R installation (see below) in combination with a manually created conda environment to run all the pre-processing steps. This might be useful if you are planning to analyze multiple datasets, because the installation of the required R packages in the R `conda` environment takes a long time. You can manually create a conda environment with
+
+```conda env create --name myenv --file envs/environment.yaml```
+
+And activate it with
+
+```source activate myenv``` 
+
+After configuring your system R as described below, from within the environment (`myenv`) install the required software with 
+
+```snakemake setup``` 
+
+Make sure you are in the environment with `conda info --envs`. To exit the environment use `source deactivate`.
+
+For more details on managing environments see [here](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html).
+
 ## Using a system R installation
 
 In some situations (notably, on OS X operating systems), installing packages inside `conda` R is difficult. In these cases, a system R installation can be used instead. To do so, perform the following steps:
