@@ -22,7 +22,7 @@ Where `workdir` is the directory of the `Snakefile`
 
 After setting up your `conda` envirionment and system R installation (as described [here](https://github.com/csoneson/ARMOR/wiki/03-Managing-software)), from within the environment run the pipeline with `snakemake`. For multiple cores use `snakemake --cores 12`
 
-## Run without conda
+## Run *without* `conda`
 
 In case you have all the necessary software in your path (see [here](https://github.com/csoneson/ARMOR/wiki/03-Managing-software)) and you don't want to use `conda`, simply run the workflow without the `--use-conda` parameter:
 
