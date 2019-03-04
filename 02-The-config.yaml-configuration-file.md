@@ -1,5 +1,8 @@
-The configuration file (`config.yaml`) contains all the paths to input, output and reference files. All of these need to be carefully specified in accordance with the specific experiment. In particular:
+The configuration file (`config.yaml`) contains all the paths to input, output and reference files and additional parameters to customize the pipeline and the performed tests. All of these need to be carefully specified in accordance with the specific experiment. 
 
+**Note:** ALL relative paths will be interpreted relative to the directory where the Snakefile is located. Alternatively, you can use absolute paths.
+
+The following details, parameters and paths have to be adjusted for your specific experiment:
 
 1. Reference annotation details:
 Specify the source of your reference files. Please be consistent with build and release versions and fill in:
@@ -22,7 +25,7 @@ Add paths to reference files. Note that you will also have to add desired paths 
 
 4. Set the path to a folder containing gzipped FASTQ files
 
-5. Set the path to the output directory. If you want the output in the current directory, set this to `"."`
+5. Set the path to the output directory. If you want the output in the directory with your Snakefile, set this to `"."`
 
 6. Optional rules:
 Set any of the following variables to `False` if the corresponding step is not required:
