@@ -19,7 +19,7 @@ To use the ARMOR workflow on your own data, follow the steps outlined below care
 
 	a. [Set up and activate a `conda` environment](https://github.com/csoneson/ARMOR/wiki/03-Managing-software)
 	
-	b. [Install software manually](https://github.com/csoneson/ARMOR/wiki/https://github.com/csoneson/ARMOR/wiki/04-Installing-software-manually)
+	b. [Install software manually](https://github.com/csoneson/ARMOR/wiki/03-Managing-software)
 
 1. [Set up the proper experimental design and contrast(s) for differential expression analysis](https://github.com/csoneson/ARMOR/wiki/06-Setting-up-the-DGE-analysis)
 
