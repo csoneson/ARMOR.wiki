@@ -22,11 +22,11 @@ And activate it with
 
 ```source activate myenv``` 
 
-After configuring your system R as described below, from within the environment (`myenv`) install the required software with 
+After configuring your system R as described below, from within the environment (`myenv`) install the required R packages with
 
 ```snakemake setup``` 
 
-Make sure you are in the environment with `conda info --envs`. To exit the environment use `source deactivate`.
+Make sure you are *in* the environment with `conda info --envs`. To exit the environment use `source deactivate`.
 
 For more details on managing environments see [here](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html).
 
