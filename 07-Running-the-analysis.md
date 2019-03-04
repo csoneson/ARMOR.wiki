@@ -24,6 +24,12 @@ From within the environment (`myenv`) run the pipeline with `snakemake`. Make su
 
 For more details on managing environments see [here](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html).
 
+## Run by specifying path to `Snakefile`
+
+```snakemake -s <path-to-Snakefile> -d <workdir>```
+
+Where `workdir` is the directory of the `Snakefile`
+
 ## Run without conda
 
 In case you have all the necessary software in your path (see [software](https://github.com/csoneson/ARMOR/wiki/03-Installing-software-manually)) and you don't want to use `conda`, simply run the workflow without the `--use-conda` parameter:
