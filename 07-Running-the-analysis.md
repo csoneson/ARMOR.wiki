@@ -18,6 +18,10 @@ First make sure the paths to all your input files are specified correctly in the
 
 Where `workdir` is the directory of the `Snakefile`
 
+## Run by specifying the `config.yaml`
+
+```snakemake --use-conda --configfile <path-to-config.yaml>```
+
 ## Run by manually creating a `conda` environment
 
 After setting up your `conda` envirionment and system R installation (as described [here](https://github.com/csoneson/ARMOR/wiki/03-Managing-software)), from within the environment run the pipeline with `snakemake`. For multiple cores use `snakemake --cores 12`
