@@ -20,7 +20,11 @@ Where `workdir` is the directory of the `Snakefile`
 
 ## Run by specifying the `config.yaml`
 
+If you want to use a `config.yaml` file that is not located in the `Snakefile` directory, you can specify it with the `--configfile` parameter. Run the workflow from the `Snakefile` directory with
+
 ```snakemake --use-conda --configfile <path-to-config.yaml>```
+
+Or see above for how to run the workflow from an arbitrary directory.
 
 ## Run by manually creating a `conda` environment
 
