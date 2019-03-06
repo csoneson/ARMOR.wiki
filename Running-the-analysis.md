@@ -50,4 +50,4 @@ If invoked as described above, `snakemake` will execute a rule if the output is 
 snakemake --use-conda -R `snakemake --list-params-changes`
 ```
 
-`--list-params-changes` will list the files that use any of the updated parameters, and `-R` will force their regeneration.
+`--list-params-changes` will list the files that use any of the updated parameters, and `-R` will force their regeneration. See [here](https://snakemake.readthedocs.io/en/stable/project_info/faq.html#how-do-i-trigger-re-runs-for-rules-with-updated-code-or-parameters) for more details.
