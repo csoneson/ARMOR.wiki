@@ -30,6 +30,4 @@ To use the ARMOR workflow on your own data, follow the steps outlined below care
 We provide a small example data set that you can use to test your setup: See [Testing the setup](https://github.com/csoneson/ARMOR/wiki/Testing-the-setup).
 
 ## Example of a real data analysis
-In the `chiron_readataworkflow` branch of the github repository, we provide the code and setup of a real data analysis with the ARMOR workflow. You can find it [here](https://github.com/csoneson/ARMOR/tree/chiron_realdataworkflow). This example uses conda to manage the required software and R, including the installation of all R packages. More details can be found in the paper **TODO: add link to preprint/paper**.
-
-For a detailed explanation of how to set up the `config.yaml` file and how to run the workflow, please see the "Using the ARMOR workflow" section above.
+If you want to see a read data analysis with the ARMOR workflow, please have a look at the `chiron_readataworkflow` branch of the ARMOR github repository. You can find it [here](https://github.com/csoneson/ARMOR/tree/chiron_realdataworkflow). This example uses conda to manage the required software, including R and the installation of all R packages. More details can be found in the "Real data walk-through" section of our paper **TODO: add link to preprint/paper**.
