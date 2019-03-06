@@ -1,3 +1,7 @@
+## Print the list of commands without executing anything
+
+It might be useful to have a look at what will happen if you start the ARMOR workflow with your current setup. To do this, run `snakemake --use-conda -npr` or `snakemake -npr` if you do not want to use conda. The `-n` parameter causes a dryrun, i.e. no execution and just displaying what will be done. The `-p` parameter prints the shell commands that will be executed by the pipeline; good for checking if file paths are correct. The `-r` parameter prints the reason why each rule will be executed (e.g. missing output file, new timestamp,...).
+
 ## Run with `--use-conda`
 
 If all the paths and individual configurations are defined in the `config.yaml` file (see [configuration](https://github.com/csoneson/ARMOR/wiki/02-The-config.yaml-configuration-file)) and `conda` is available (see [managing software](https://github.com/csoneson/ARMOR/wiki/Managing-software)), the workflow can be run from the command line with
