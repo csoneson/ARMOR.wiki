@@ -1,4 +1,4 @@
-Before running the workflow, you set the top output directory in the [`config.yaml`](https://github.com/csoneson/ARMOR/blob/39b32c3fae8e17dfd89ccf8c3a8c9cb99f939088/config.yaml#L67) file. All output files will be generated in this directory. If the full workflow is executed, the output directory will have the following structure:
+Before running the workflow, you have to specify the top output directory in the [`config.yaml`](https://github.com/csoneson/ARMOR/blob/39b32c3fae8e17dfd89ccf8c3a8c9cb99f939088/config.yaml#L67) file. All output files will be generated in this directory. If the full workflow is executed, the output directory will have the following structure:
 
 ```
 outputdir
