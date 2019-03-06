@@ -18,7 +18,7 @@ First make sure the paths to all your input files are specified correctly in the
 
 ```snakemake --use-conda -s <path-to-Snakefile> -d <workdir>```
 
-Where `workdir` is the directory of the `Snakefile`
+Where `workdir` is the directory of the `Snakefile`.
 
 ## Run by specifying the `config.yaml`
 
