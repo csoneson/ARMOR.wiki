@@ -11,12 +11,12 @@ To use the ARMOR workflow on your own data, follow the steps outlined below care
 	git clone https://github.com/csoneson/ARMOR.git
 	cd ARMOR
 	```
-1. [Prepare the input files (FASTQ files and a metadata file)](https://github.com/csoneson/ARMOR/wiki/Preparing-the-input-files)
+1. [Prepare the input files](https://github.com/csoneson/ARMOR/wiki/Preparing-the-input-files)
 
 1. [Prepare the configuration file (`config.yaml`)](https://github.com/csoneson/ARMOR/wiki/The-config.yaml-configuration-file)
 
 1. Make sure that all the necessary software is available. This can be done in three ways:
-   1. [Using conda to install software (recommended)](https://github.com/csoneson/ARMOR/wiki/Managing-software)
+   1. [Use conda to install software (recommended)](https://github.com/csoneson/ARMOR/wiki/Managing-software)
    2. [Set up and activate a `conda` environment](https://github.com/csoneson/ARMOR/wiki/Managing-software)
    3. [Install software manually](https://github.com/csoneson/ARMOR/wiki/Managing-software)
 
@@ -30,4 +30,4 @@ To use the ARMOR workflow on your own data, follow the steps outlined below care
 We provide a small example data set that you can use to test your setup: See [Testing the setup](https://github.com/csoneson/ARMOR/wiki/Testing-the-setup).
 
 ## Example of a real data analysis
-If you want to see a read data analysis with the ARMOR workflow, please have a look at the `chiron_readataworkflow` branch of the ARMOR github repository. You can find it [here](https://github.com/csoneson/ARMOR/tree/chiron_realdataworkflow). This example uses conda to manage the required software, including R and the installation of all R packages. More details can be found in the "Real data walk-through" section of our paper **TODO: add link to preprint/paper**.
+If you want to see a real data analysis with the ARMOR workflow, please have a look at the `chiron_readataworkflow` branch of the ARMOR GitHub repository. You can find it [here](https://github.com/csoneson/ARMOR/tree/chiron_realdataworkflow). This example uses conda to manage the required software, including R and the installation of all R packages. More details can be found in the "Real data walk-through" section of our paper **TODO: add link to preprint/paper**.
