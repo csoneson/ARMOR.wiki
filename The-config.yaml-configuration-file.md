@@ -35,11 +35,11 @@ Add paths to reference files. Note that you will also have to add desired paths 
 
 6. R setup
 -  Specify if  you want to install R and all required packages inside a conda enviroment, set `useCondaR` to "False" if not. See [03 Managing software](https://github.com/csoneson/ARMOR/wiki/03-Managing-software) for more information on using a system R installation. 
-- Specify the `R` binary if you want to use a local R installation (only required if `useCondR: False`).
+- Specify the `R` binary if you want to use a local R installation (only required if `useCondaR: False`).
 
 7. Optional rules:
 Set any of the following variables to `False` if the corresponding analysis step is not required:
-  - `run_trimming`: Adapter and quality trimming with TrimGalore.
+  - `run_trimming`: Adapter and quality trimming with TrimGalore!.
   - `run_STAR`: Genome mapping with STAR, BAM file indexing and conversion to bigWig format.
   - `run_DRIMSeq`: Differential transcript usage analysis with DRIMSeq.
   - `run_camera`: Gene set analysis with camera.
