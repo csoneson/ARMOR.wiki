@@ -1,5 +1,3 @@
-**Note:** If you do not want to use conda to manage your software (i.e. run-mode 2 and 3 of [Managing software](https://github.com/csoneson/ARMOR/wiki/Managing-software), simply omit the `--use-conda` parameter from the example commands below.
-
 ## Run with `--use-conda`
 
 If all the paths and individual configurations are defined in the `config.yaml` file (see [configuration](https://github.com/csoneson/ARMOR/wiki/02-The-config.yaml-configuration-file)) and `conda` is available (see [managing software](https://github.com/csoneson/ARMOR/wiki/Managing-software)), the workflow can be run from the command line with
@@ -30,10 +28,12 @@ Or see above for how to run the workflow from an arbitrary directory.
 
 ## Run by manually creating a `conda` environment
 
-After setting up your `conda` environment and system R installation (as described [here](https://github.com/csoneson/ARMOR/wiki/Managing-software)), activate the environment and from within the environment run the pipeline with `snakemake`. For multiple cores use `snakemake --cores 12`
+After setting up your `conda` environment and system R installation (as described [here](https://github.com/csoneson/ARMOR/wiki/Managing-software)), activate the environment and from within the environment run the pipeline with `snakemake`. For multiple cores use `snakemake --cores 12`.
 
 ## Run *without* `conda`
 
 In case you have all the necessary software in your path (see [here](https://github.com/csoneson/ARMOR/wiki/Managing-software)) and you don't want to use `conda`, simply run the workflow without the `--use-conda` parameter:
 
-```snakemake```
+```snakemake```.
+
+**Summary:** If you do not want to use conda to manage your software (i.e. run-mode 2 and 3 of [Managing software](https://github.com/csoneson/ARMOR/wiki/Managing-software), simply omit the `--use-conda` parameter from the example commands below.
