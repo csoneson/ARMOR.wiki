@@ -1,3 +1,5 @@
+**Note:** If you do not want to use conda to manage your software (i.e. run-mode 2 and 3 of [Managing software](https://github.com/csoneson/ARMOR/wiki/Managing-software), simply omit the `--use-conda` parameter from the example commands below.
+
 ## Run with `--use-conda`
 
 If all the paths and individual configurations are defined in the `config.yaml` file (see [configuration](https://github.com/csoneson/ARMOR/wiki/02-The-config.yaml-configuration-file)) and `conda` is available (see [managing software](https://github.com/csoneson/ARMOR/wiki/Managing-software)), the workflow can be run from the command line with
