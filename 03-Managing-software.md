@@ -14,7 +14,7 @@ The `setup` Snakemake rule can be used to create the required `conda` environmen
 
 ```snakemake --use-conda setup```
 
-## 2. Creating a `conda` environment
+## 2. Manually creating a `conda` environment
 
 You can use your own R installation (see below) in combination with a manually created conda environment to run all the pre-processing steps. This might be useful if you are planning to analyze multiple datasets, because the installation of the required R packages in the R `conda` environment takes a long time. You can manually create a conda environment with
 
