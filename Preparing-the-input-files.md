@@ -6,7 +6,7 @@ The [`Snakefile`](https://github.com/csoneson/ARMOR/blob/master/Snakefile) assum
 * `<sample-name>.<fqsuffix>.gz` for single-end reads
 * `<sample-name>_<fqext1>.<fqsuffix>.gz` and `<sample-name>_<fqext1>.<fqsuffix>.gz` for paired-end reads. 
 
-Please provide the path to the FASTQ directory and a description of the <fqsuffix> (and <fqext1>/<fqext1> if you have paired end reads) in the [config.yaml](https://github.com/csoneson/ARMOR/blob/2f0020426c1a1137860b0af2aece137f647f0abf/config.yaml#L71-74) file. See [The config.yaml configuration file](https://github.com/csoneson/ARMOR/wiki/The-config.yaml-configuration-file) for more details.
+Please provide the path to the FASTQ directory and a description of the <fqsuffix> (and <fqext1>/<fqext1> if you have paired end reads) in the [config.yaml](https://github.com/csoneson/ARMOR/blob/2f0020426c1a1137860b0af2aece137f647f0abf/config.yaml#L71-L74) file. See [The config.yaml configuration file](https://github.com/csoneson/ARMOR/wiki/The-config.yaml-configuration-file) for more details.
 
 ### A metadata text file containing any information about the samples
 
