@@ -23,7 +23,7 @@ Add paths to reference files. Note that you will also have to add desired paths 
 -  Specify the path to the metadata file in the requested line (`metatxt: `).
 -  Specify a design formula, e.g. `"~ 0 + group"`. This formula will be used to fit a model in edgeR, camera and DRIMSeq. It must be a string (enclose in "") and the predictor (here `group`) should correspond to one of the column names in the metadata text file. Arbitrary designs are supported. 
 -  Define one or more contrasts as a (comma-separated) list.
--  Specify the gene sets for the gene set analysis with camera. Leave it blank, if gene set analysis should not be performed.
+-  Specify the gene sets for the gene set analysis with camera. This parameter is only required if `run_camera` is True (see below 7. Optional rules)
 -  Set the maximal number of cores to use for the tools that support multi-threading.
 
 4. FASTQ input files
@@ -42,3 +42,4 @@ Set any of the following variables to `False` if the corresponding analysis step
   - `run_trimming`: Adapter and quality trimming with TrimGalore.
   - `run_STAR`: Genome mapping with STAR, BAM file indexing and conversion to bigWig format.
   - `run_DRIMSeq`: Differential transcript usage analysis with DRIMSeq.
+  - `run_camera`: Gene set analysis with camera.
