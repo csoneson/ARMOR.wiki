@@ -11,22 +11,22 @@ To use the ARMOR workflow on your own data, follow the steps outlined below care
 	git clone https://github.com/csoneson/ARMOR.git
 	cd ARMOR
 	```
-1. [Prepare the input files (FASTQ files and a metadata file)](https://github.com/csoneson/ARMOR/wiki/01-Preparing-the-input-files)
+1. [Prepare the input files (FASTQ files and a metadata file)](https://github.com/csoneson/ARMOR/wiki/Preparing-the-input-files)
 
-1. [Prepare the configuration file (`config.yaml`)](https://github.com/csoneson/ARMOR/wiki/02-The-config.yaml-configuration-file)
+1. [Prepare the configuration file (`config.yaml`)](https://github.com/csoneson/ARMOR/wiki/The-config.yaml-configuration-file)
 
 1. Make sure that all the necessary software is available. This can be done in two ways:
 
-	a. [Set up and activate a `conda` environment](https://github.com/csoneson/ARMOR/wiki/03-Managing-software)
+	a. [Set up and activate a `conda` environment](https://github.com/csoneson/ARMOR/wiki/Managing-software)
 	
-	b. [Install software manually](https://github.com/csoneson/ARMOR/wiki/03-Managing-software)
+	b. [Install software manually](https://github.com/csoneson/ARMOR/wiki/Managing-software)
 
-1. [Set up the proper experimental design and contrast(s) for differential expression analysis](https://github.com/csoneson/ARMOR/wiki/06-Setting-up-the-DGE-analysis)
+1. [Set up the proper experimental design and contrast(s) for differential expression analysis](https://github.com/csoneson/ARMOR/wiki/0Setting-up-the-DGE-analysis)
 
-1. [Run the analysis](https://github.com/csoneson/ARMOR/wiki/07-Running-the-analysis)
+1. [Run the analysis](https://github.com/csoneson/ARMOR/wiki/Running-the-analysis)
 
-1. [Visualize results with `iSEE`](https://github.com/csoneson/ARMOR/wiki/09-Visualizing-results-with-iSEE)
+1. [Visualize results with `iSEE`](https://github.com/csoneson/ARMOR/wiki/Visualizing-results-with-iSEE)
 
 ## Testing the setup
-We provide a small example data set that you can use to test your setup: See [Testing the setup](https://github.com/csoneson/ARMOR/wiki/04-Testing-the-setup).
+We provide a small example data set that you can use to test your setup: See [Testing the setup](https://github.com/csoneson/ARMOR/wiki/Testing-the-setup).
 
