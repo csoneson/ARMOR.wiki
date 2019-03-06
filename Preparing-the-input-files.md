@@ -3,10 +3,10 @@ Two types of input files are required for running the ARMOR workflow:
 ### The compressed FASTQ files containing the sequencing reads
 
 The [`Snakefile`](https://github.com/csoneson/ARMOR/blob/master/Snakefile) assumes that the FASTQ files are named according to the pattern:
-* `<sample-name>.fastq.gz` for single-end reads
-* `<sample-name>_R1.fastq.gz` and `<sample-name>_R2.fastq.gz` for paired-end reads. 
+* `<sample-name>.<fqsuffix>.gz` for single-end reads
+* `<sample-name>_<fqext1>.<fqsuffix>.gz and <sample-name>_<fqext1>.<fqsuffix>.gz` for paired-end reads. 
 
-If this is not the case you need to rename the files or modify the [`Snakefile`](https://github.com/csoneson/ARMOR/blob/master/Snakefile) accordingly.
+Please provide the path to the FASTQ directory and a description of the <fqsuffix> (and <fqext1>/<fqext1> if you have paired end reads) in the [config.yaml](https://github.com/csoneson/ARMOR/blob/2f0020426c1a1137860b0af2aece137f647f0abf/config.yaml#L71-74) file. See [The config.yaml configuration file](https://github.com/csoneson/ARMOR/wiki/The-config.yaml-configuration-file) for more details.
 
 ### A metadata text file containing any information about the samples
 
