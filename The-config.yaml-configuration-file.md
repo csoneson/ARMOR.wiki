@@ -29,9 +29,9 @@ Add paths to reference files. Note that you will also have to add desired paths 
 4. FASTQ input files
 -  Set the path to a folder containing gzipped FASTQ files
 -  Specify the extension distinguishing between the two files of paired-end reads (not required for single-end reads).
--  Specify the file extension (e.g. fastq)
+-  Specify the file extension (e.g. fastq).
 
-5. Set the path to the output directory. If you want the output in the directory with your Snakefile, set this to `"."`
+5. Set the path to the output directory. If you want the output in the directory with your Snakefile, set this to `"."`.
 
 6. R setup
 -  Specify if  you want to install R and all required packages inside a conda enviroment, set `useCondaR` to "False" if not. See [03 Managing software](https://github.com/csoneson/ARMOR/wiki/03-Managing-software) for more information on using a system R installation. 
