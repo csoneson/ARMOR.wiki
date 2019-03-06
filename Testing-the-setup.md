@@ -2,7 +2,7 @@ If you would like to test the installation of the ARMOR workflow, the repository
 
 ```snakemake --use-conda```.
 
-If you have all the software in your path or you want to use a manually create conda environment + system R installation, run the workflow with
+If you have all the software in your path or you want to use a manually created conda environment + system R installation, run the workflow with
 
 ```snakemake```.
 
