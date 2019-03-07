@@ -22,7 +22,8 @@ You can use your own R installation (see below) in combination with a manually c
 
 And activate it with
 
-```source activate myenv``` 
+```conda activate myenv``` 
+NOTE: `source activate myenv` for conda versions under 4.4.
 
 After configuring your system R as described below (**needed for this run-mode**), from within the environment (`myenv`) install the required R packages with
 
