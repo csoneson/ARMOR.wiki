@@ -2,7 +2,7 @@ All software packages required by the workflow can be installed in [`conda`](htt
 
 The environment files contain version numbers of all the required software, reflecting the combination of software versions with which the workflow has been tested. In order to install and use a newer version of any of the software packages, modify the version numbers in the environment file accordingly. 
 
-## How to you want to manage your software?
+## How do you want to manage your software?
 ![](https://github.com/csoneson/ARMOR/blob/master/img/software_management.png)
 
 The diagram above indicates the **three** different ways in which you can manage the software for the ARMOR workflow, i.e. using conda, using a manually installed conda environment and a system R installation, and manually installing all required software. If you want to use a system R installation, you will have to adjust some parameters in the `config.yaml` and the `.Renviron` file (see "Using a system R installation" below).
