@@ -42,7 +42,7 @@ In case you have all the necessary software in your path (see [here](https://git
 
 **Summary:** If you do not want to use conda to manage your software (i.e. run-mode 2 and 3 of [Managing software](https://github.com/csoneson/ARMOR/wiki/Managing-software), simply omit the `--use-conda` parameter from the example commands.
 
-## Force re-execution upon configuraton parameter changes
+## Force re-execution upon configuration parameter changes
 
 If invoked as described above, `snakemake` will execute a rule if the output is out-of-date with respect to the input, as determined by the time stamps of the corresponding files. In order to force re-execution in cases where the parameters (defined in the `config.yaml` file) have changed, call `snakemake` as:
 
