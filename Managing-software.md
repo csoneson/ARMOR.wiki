@@ -22,13 +22,13 @@ You can use your own R installation (see below) in combination with a manually c
 
 And activate it with
 
-```conda activate myenv```, or `source activate myenv` for conda versions under 4.4.
+```conda activate myenv```, or `source activate myenv` for conda versions under 4.6.
 
 After configuring your system R as described below (**needed for this run-mode**), from within the environment (`myenv`) install the required R packages with
 
 ```snakemake setup``` 
 
-Make sure you are **in** the environment with `conda info --envs`. To exit the environment use `source deactivate`.
+Make sure you are **in** the environment with `conda info --envs`. To exit the environment use `conda deactivate`.
 
 For more details on managing environments see [here](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html).
 
