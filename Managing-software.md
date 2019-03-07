@@ -76,7 +76,9 @@ You also need to make sure that all necessary R packages are installed. The work
 - [DRIMSeq](http://bioconductor.org/packages/DRIMSeq/) (optional)
 
 ## Summary
-![](https://github.com/csoneson/ARMOR/blob/master/img/summary_runArmor.png)
+![](https://github.com/csoneson/ARMOR/blob/master/img/run_modes_Armor.png)
+
+This diagram shows the three different run-modes explained above. In the "Requirements" boxes on the left, the required files and software are highlighted in yellow. Specific parameters that need to be adjusted are listed with each file. The green highlighted parts are the path to your system R binary and the desired R library. These paths are specific for your setup and need to be filled out accordingly! The boxes in the middle column list the code that needs to be run in order to install the software and to run the pipeline. 
 
 ## Checking software versions
 
