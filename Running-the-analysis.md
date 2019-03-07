@@ -32,7 +32,7 @@ Or see above for how to run the workflow from an arbitrary directory.
 
 ## Run by manually creating a `conda` environment
 
-After setting up your `conda` environment and system R installation (as described [here](https://github.com/csoneson/ARMOR/wiki/Managing-software)), activate the environment and from within the environment run the pipeline with `snakemake`. For multiple cores use `snakemake --cores 12`.
+After setting up your `conda` environment and system R installation (*read here first!* [here](https://github.com/csoneson/ARMOR/wiki/Managing-software)), activate the environment and from within the environment run the pipeline with `snakemake`. For multiple cores use `snakemake --cores 12`.
 
 ## Run *without* `conda`
 
