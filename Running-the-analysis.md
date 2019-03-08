@@ -14,6 +14,10 @@ If you want to use multiple cores, just do
 
 ```snakemake --use-conda --cores 12```
 
+If you want to run a specific rule, just do
+ 
+```snakemake --use-conda ruleName```
+
 ## Run from a different directory
 
 First make sure the paths to all your input files are specified correctly in the `config.yaml` (see [here](https://github.com/csoneson/ARMOR/wiki/The-config.yaml-configuration-file)). Relative paths will be interpreted relative to the `Snakefile` directory! To run the workflow outside of the folder containing the `Snakefile` (and all the scripts), specify the `Snakefile` path, and the path to the folder containing this file 
