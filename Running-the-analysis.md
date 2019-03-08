@@ -16,7 +16,7 @@ If you want to use multiple cores, just do
 
 If you want to run a specific rule, just do
  
-```snakemake --use-conda ruleName```
+```snakemake --use-conda <ruleName>```
 
 ## Run from a different directory
 
