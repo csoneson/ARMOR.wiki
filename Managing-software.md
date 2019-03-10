@@ -7,7 +7,7 @@ The environment files contain version numbers of all the required software, refl
 
 The diagram above indicates the **three** different ways in which you can manage the software for the ARMOR workflow, i.e. using conda, using a manually installed conda environment and a system R installation, and manually installing all required software. If you want to use a system R installation, you will have to adjust some parameters in the `config.yaml` and the `.Renviron` file (see "Using a system R installation" below).
 
-You can manage the software in the follwing **3** different ways:
+You can manage the software in the following **3** different ways:
 
 ## 1. Using `conda` to install software (recommended)
 
@@ -39,7 +39,7 @@ For more details on managing environments see [here](https://conda.io/projects/c
 
 ## Using a system R installation
 
-In some situations (notably, on OS X operating systems), installing packages inside `conda` R is difficult. In these cases, a system R installation can be used instead. To do so, perform the following steps:
+In some situations (notably, on macOS/OS X operating systems), installing packages inside `conda` R is difficult. In these cases, a system R installation can be used instead. To do so, perform the following steps:
 - Change the values of the `useCondaR` variable in the [`config.yaml`](https://github.com/csoneson/ARMOR/blob/39b32c3fae8e17dfd89ccf8c3a8c9cb99f939088/config.yaml#L74) to `False`.
 - Set the path to the system R binary in the `Rbin` variable in [`config.yaml`](https://github.com/csoneson/ARMOR/blob/39b32c3fae8e17dfd89ccf8c3a8c9cb99f939088/config.yaml#L75).
 - Set the path to the desired R library in the `.Renviron` file. This can be an existing library directory, or an empty directory.
