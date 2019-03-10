@@ -16,7 +16,7 @@ Assuming that snakemake and conda are installed (see above), here is how to quic
    cd ARMOR
    snakemake --use-conda
    ```
-This will clone to ARMOR repository to your computer, create conda environments with the required software and R packages installed and run the workflow on the small example dataset that we provide.
+This will clone the ARMOR repository to your computer, create conda environments with the required software and R packages installed and run the workflow on the small example dataset that we provide.
 
 **Note:** The installation of the required software in the conda environments will take some time!
 
