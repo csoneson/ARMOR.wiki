@@ -5,7 +5,7 @@ This is a graph of the ARMOR (**A**utomated **R**eproducible **MO**dular **R**NA
 
 ## Requirements
 
-AMROR requires snakemake and (optionally but recommended) conda. See the [snakemake manual](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html) and the [conda user guide](https://conda.io/projects/conda/en/latest/user-guide/install/index.html) for help with the installation.
+ARMOR requires snakemake and (optionally but recommended) conda. See the [snakemake manual](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html) and the [conda user guide](https://conda.io/projects/conda/en/latest/user-guide/install/index.html) for help with the installation.
 
 ## Quick start
 
