@@ -15,7 +15,7 @@ First, ensure that `conda` is available and, if necessary, add the channels `r`,
 
 Also make sure Snakemake is installed. You can use `conda install -c bioconda -c conda-forge snakemake` or do a global installation as described [here](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html). 
 
-### 1a. Using `conda` to install R and all required R packages (recommended).
+### 1a. Using `conda` to also install R and all required R packages (recommended).
 
 We recommend to install all software including R and the required R packages with `conda`.
 
