@@ -14,4 +14,4 @@ If you have all the software in your path or you want to use a manually created 
 
 ```snakemake```
 
-See [https://github.com/csoneson/ARMOR/wiki/Managing-software](https://github.com/csoneson/ARMOR/wiki/Managing-software) for an explanation of the three different ways to manage the software.
+See [Managing-software](https://github.com/csoneson/ARMOR/wiki/Managing-software) for an explanation of the three different ways to manage the software.
