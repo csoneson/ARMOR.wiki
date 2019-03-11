@@ -43,3 +43,5 @@ Set any of the following variables to `False` if the corresponding analysis step
   - `run_STAR`: Genome mapping with STAR, BAM file indexing and conversion to bigWig format.
   - `run_DRIMSeq`: Differential transcript usage analysis with DRIMSeq.
   - `run_camera`: Gene set analysis with camera.
+
+As an example, a real data analysis with the ARMOR workflow is provided in the `chiron_readataworkflow` branch of the ARMOR GitHub repository. You can find it [here](https://github.com/csoneson/ARMOR/tree/chiron_realdataworkflow).
