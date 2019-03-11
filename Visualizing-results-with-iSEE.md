@@ -16,3 +16,7 @@ sce_t <- sce$sce_tx
 app <- iSEE(sce_g)
 shiny::runApp(app)
 ```
+
+### Further customization
+
+The [`iSEE`](http://bioconductor.org/packages/iSEE) package is highly customizable and full details are available from the package landing page: [http://bioconductor.org/packages/iSEE](http://bioconductor.org/packages/release/bioc/html/iSEE.html). An example panel customization with a set of standard visualizations is provided in the  https://github.com/csoneson/ARMOR/blob/chiron_realdataworkflow/E-MTAB-7029/run_iSEE.R
