@@ -23,11 +23,11 @@ The `setup` Snakemake rule can be used to create the required `conda` environmen
 
 You can use your own R installation (see below) in combination with a manually created conda environment to run all the pre-processing steps. This might be useful if you are planning to analyze multiple datasets, because the installation of the required R packages in the R `conda` environment takes a long time. You can manually create a conda environment with
 
-```conda env create --name myenv --file envs/environment.yaml```
+```conda env create --name ARMOR --file envs/environment.yaml```
 
 And activate it with
 
-```conda activate myenv```, or `source activate myenv` for conda versions under 4.6.
+```conda activate ARMOR```, or `source activate ARMOR` for conda versions under 4.6.
 
 After configuring your system R as described below (**needed for this run-mode**), from within the environment (`myenv`) install the required R packages with
 
@@ -39,10 +39,10 @@ For more details on managing environments see [here](https://conda.io/projects/c
 
 ## Using a system R installation
 
-In some situations (notably, on macOS/OS X operating systems), installing packages inside `conda` R is difficult. In these cases, a system R installation can be used instead. To do so, perform the following steps:
+In some situations (e.g., Mac OS X), installing R packages inside conda R is difficult. In these cases or if one simply prefers to use a system R installation, the following modifications can be used:
 - Change the values of the `useCondaR` variable in the [`config.yaml`](https://github.com/csoneson/ARMOR/blob/39b32c3fae8e17dfd89ccf8c3a8c9cb99f939088/config.yaml#L74) to `False`.
 - Set the path to the system R binary in the `Rbin` variable in [`config.yaml`](https://github.com/csoneson/ARMOR/blob/39b32c3fae8e17dfd89ccf8c3a8c9cb99f939088/config.yaml#L75).
-- Set the path to the desired R library in the `.Renviron` file. This can be an existing library directory, or an empty directory.
+- Set the path to the desired R library in the `.Renviron` file. This can be an existing library directory, or an empty directory. If packages need to be installed, write access to this directory is needed.
 - In case the library directory defined in the previous step does not exist, create it.
 
 **NOTE**: You can use your own R with either of the 3 run-modes, but it is necessary for run-modes 2 and 3.
@@ -79,6 +79,8 @@ You also need to make sure that all necessary R packages are installed. The work
 - [SummarizedExperiment](http://bioconductor.org/packages/SummarizedExperiment/)
 - [SingleCellExperiment](http://bioconductor.org/packages/SingleCellExperiment/)
 - [DRIMSeq](http://bioconductor.org/packages/DRIMSeq/) (optional)
+
+This list of software and packages can also be found at [envs/environment.yaml](https://github.com/csoneson/ARMOR/blob/master/envs/environment.yaml) and [scripts/install_pkgs.R](https://github.com/csoneson/ARMOR/blob/master/scripts/install_pkgs.R), respectively.
 
 ## Summary
 ![](https://github.com/csoneson/ARMOR/blob/master/img/run_modes_ARMOR.png)
