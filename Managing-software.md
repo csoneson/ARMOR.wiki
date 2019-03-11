@@ -15,7 +15,19 @@ First, ensure that `conda` is available and, if necessary, add the channels `r`,
 
 Also make sure Snakemake is installed. You can use `conda install -c bioconda -c conda-forge snakemake` or do a global installation as described [here](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html). 
 
+### 1a. Using `conda` to install R and all required R packages (recommended).
+
+We recommend to install all software including R and the required R packages with `conda`.
+
 The `setup` Snakemake rule can be used to create the required `conda` environments and install the necessary R packages:
+
+```snakemake --use-conda setup```
+
+### 1b. Using s system R installation
+
+You can use your system R installation (see below) and still manage all other software with conda. You have to configure your system R as described below ("Using a system R installation").
+
+Then, you can create the `conda` environment and install the required software and R packages with 
 
 ```snakemake --use-conda setup```
 
@@ -45,7 +57,7 @@ In some situations (e.g., Mac OS X), installing R packages inside conda R is dif
 - Set the path to the desired R library in the `.Renviron` file. This can be an existing library directory, or an empty directory. If packages need to be installed, write access to this directory is needed.
 - In case the library directory defined in the previous step does not exist, create it.
 
-**NOTE**: You can use your own R with either of the 3 run-modes, but it is necessary for run-modes 2 and 3.
+**NOTE**: You can use your own R with either of the 3 run-modes, but it is necessary for run-modes 1b, 2 and 3.
 
 
 ## 3. Installing software manually
