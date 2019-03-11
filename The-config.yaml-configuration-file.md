@@ -19,7 +19,7 @@ Add paths to reference files. Note that you will also have to add desired paths 
 
 3. Information about the experiment:
 -  Specify the read length for your RNA-seq reads.
--  Specify the mean and standard deviation of the fragment length.
+-  Specify the mean and standard deviation of the fragment length (see the [Salmon documentation](https://salmon.readthedocs.io/en/latest/salmon.html#fldmean) for more information).
 -  Specify the path to the metadata file in the requested line (`metatxt: `).
 -  Specify a design formula, e.g. `"~ 0 + group"`. This formula will be used to fit a model in edgeR, camera and DRIMSeq. It must be a string (enclose in `""`) and the predictors (here `group`) should correspond to column names in the metadata text file. Arbitrary designs are supported. 
 -  Define one or more contrasts as a (comma-separated) list.
