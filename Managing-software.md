@@ -23,7 +23,7 @@ The `setup` Snakemake rule can be used to create the required `conda` environmen
 
 ```snakemake --use-conda setup```
 
-### 1b. Using s system R installation
+### 1b. Using a system R installation
 
 You can use your system R installation (see below) and still manage all other software with conda. You have to configure your system R as described below ("Using a system R installation").
 
