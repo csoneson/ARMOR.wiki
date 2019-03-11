@@ -16,4 +16,4 @@ ARMOR provides the `checkinputs` rule, which will let you check that the specifi
 snakemake --use-conda checkinputs
 ```
 
-(or exclude `--use-conda` if you are running without conda). Note that the target will not be considered out-of-date unless the `config.yaml` or `metadata` files changed, but you can force snakemake to execute the rule by adding `-f` to the call. 
+(or exclude `--use-conda` if you are managing the software separately). Note that the target will not be considered out-of-date unless the `config.yaml` or `metadata` files changed, but you can force snakemake to execute the rule by adding `-f` to the call. 
