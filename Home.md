@@ -17,7 +17,7 @@ Assuming that snakemake and conda are installed (see above), here is how to quic
    ```
 This will clone the ARMOR repository to your computer, create conda environments with the required software and R packages installed and run the workflow on the small example dataset that we provide.
 
-**Note:** The installation of the required software in the conda environments will take some time! And, this will likely not work on Mac OS X unless your system is setup with the necessary libraries to compile R packages.
+**Note:** The installation of the required software in the conda environments will take some time! And, this will likely not work on Mac OS X unless your system is setup with the necessary libraries to compile R packages; see [Managing software](https://github.com/csoneson/ARMOR/wiki/Managing-software)
 
 ## Using the ARMOR workflow
 To use the ARMOR workflow on your own data, follow the steps outlined below carefully.
