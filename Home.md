@@ -46,4 +46,6 @@ To use the ARMOR workflow on your own data, follow the steps outlined below care
 We provide a small example data set that you can use to test your setup: See [Testing the setup](https://github.com/csoneson/ARMOR/wiki/Testing-the-setup).
 
 ## Example of a real data analysis
-If you want to see a real data analysis with the ARMOR workflow, please have a look at the `chiron_readataworkflow` branch of the ARMOR GitHub repository. You can find it [here](https://github.com/csoneson/ARMOR/tree/chiron_realdataworkflow). This example uses conda to manage the required software, including R and the installation of all R packages. More details can be found in the "Real data walk-through" section of our paper **TODO: add link to preprint/paper**.
+If you want to see a real data analysis with the ARMOR workflow, please have a look at the `chiron_readataworkflow` branch of the ARMOR GitHub repository. You can find it [here](https://github.com/csoneson/ARMOR/tree/chiron_realdataworkflow). This example uses conda to manage the required software, including R and the installation of all R packages. More details can be found in the "Real data walk-through" section of our preprint:
+
+S Orjuela*, R Huang*, KM Hembach*, MD Robinson, C Soneson: ARMOR: an Automated Reproducible MOdular workflow for preprocessing and differential analysis of RNA-seq data. bioRxiv doi: [https://doi.org/10.1101/575951](https://doi.org/10.1101/575951)
