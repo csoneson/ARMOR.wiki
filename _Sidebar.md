@@ -9,3 +9,4 @@
 8.  [Visualizing results with iSEE](https://github.com/csoneson/ARMOR/wiki/Visualizing-results-with-iSEE)
 9.  [Method description](https://github.com/csoneson/ARMOR/wiki/Method-description)
 10.  [Managing multiple projects](https://github.com/csoneson/ARMOR/wiki/Managing-multiple-projects)
+11. [Troubleshooting](https://github.com/csoneson/ARMOR/wiki/Troubleshooting)
