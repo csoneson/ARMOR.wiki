@@ -55,3 +55,11 @@ snakemake --use-conda -R `snakemake --list-params-changes`
 ```
 
 `--list-params-changes` will list the files that use any of the updated parameters, and `-R` will force their regeneration. See [here](https://snakemake.readthedocs.io/en/stable/project_info/faq.html#how-do-i-trigger-re-runs-for-rules-with-updated-code-or-parameters) for more details.
+
+## Get a nice summary of your workflow run 
+
+Use 
+```
+snakemake -D > summary.txt
+```
+To generate a detailed summary of your run. As explained in the [snakemake manual](https://snakemake.readthedocs.io/en/stable/executable.html): **Prints a summary of all files created by the workflow. The has the following columns: filename, modification time, rule version, input file(s), shell command, status, plan.**
