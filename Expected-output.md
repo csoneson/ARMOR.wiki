@@ -2,6 +2,9 @@ Before running the workflow, you have to specify the top output directory in the
 
 ```
 outputdir
+    |--benchmarks
+    |    |--fastqc_sample1_R1.txt
+    |    |--...
     |--FastQC
     |    |--sample1_R1_fastqc.html
     |    |--...
