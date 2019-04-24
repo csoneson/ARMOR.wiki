@@ -62,4 +62,10 @@ Use
 ```
 snakemake -D > summary.txt
 ```
-To generate a detailed summary of your run. As explained in the [snakemake manual](https://snakemake.readthedocs.io/en/stable/executable.html): **Prints a summary of all files created by the workflow. The has the following columns: filename, modification time, rule version, input file(s), shell command, status, plan.**
+To generate a detailed summary of your run after it's finished, without re-running the workflow. As explained in the [snakemake manual](https://snakemake.readthedocs.io/en/stable/executable.html): **Prints a summary of all files created by the workflow. The has the following columns: filename, modification time, rule version, input file(s), shell command, status, plan.**
+
+or use 
+```
+snakemake --report report.html
+```
+To generate a nice visual report of running times and statistics of your run.
