@@ -21,4 +21,4 @@ shiny::runApp(app)
 
 The [`iSEE`](http://bioconductor.org/packages/iSEE) package is highly customizable and full details are available from the package landing page: [http://bioconductor.org/packages/iSEE](http://bioconductor.org/packages/release/bioc/html/iSEE.html). 
 
-An example panel customization with a set of standard RNA-seq visualizations is provided in the `chiron_realdataworkflow` branch in [`E-MTAB-7029/run_iSEE.R`](https://github.com/csoneson/ARMOR/blob/chiron_realdataworkflow/E-MTAB-7029/run_iSEE.R).
+An example panel customization with a set of standard RNA-seq visualizations is provided in the `chiron_realdataworkflow` branch in [`E-MTAB-7029/run_iSEE.R`](https://github.com/csoneson/ARMOR/blob/chiron_realdataworkflow/E-MTAB-7029/run_iSEE.R). Note that the code in this script is adapted to the E-MTAB-7029 data set (e.g., in terms of file paths, reference files, sample IDs and contrasts of interest), and thus should only be considered as an example.
