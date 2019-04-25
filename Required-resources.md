@@ -1,6 +1,6 @@
 ![](https://github.com/csoneson/ARMOR/blob/benchmarks/img/benchmark_summary.png)
 
-The required resources for the generation of each output file (grouped by the Snakemake rule) in the real data walk-through, as reported by the benchmarking directive of Snakemake. The four different panels show the read and written bytes (in MB), the memory usage (in Mb) and the run time (in seconds). RSS = Resident Set Size. IO = Input/Output.
+The required resources for the generation of each output file (grouped by the Snakemake rule) in the real data walk-through, as reported by the benchmarking directive of Snakemake. The four different panels show the read and written bytes (in MB), the memory usage (in MB) and the run time (in seconds). RSS = Resident Set Size. IO = Input/Output.
 
 The code for the real data walk-through is in the [`chiron_readataworkflow`](https://github.com/csoneson/ARMOR/tree/chiron_realdataworkflow) branch of the ARMOR GitHub repository. More details can be found in the "Real data walk-through" section of our [preprint](https://doi.org/10.1101/575951).
 
