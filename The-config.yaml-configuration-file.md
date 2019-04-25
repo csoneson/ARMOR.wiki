@@ -24,7 +24,7 @@ Add paths to reference files. Note that you will also have to add desired paths 
 -  Specify a design formula, e.g. `"~ 0 + group"`. This formula will be used to fit a model in edgeR, camera and DRIMSeq. It must be a string (enclose in `""`) and the predictors (here `group`) should correspond to column names in the metadata text file. Arbitrary designs are supported. 
 -  Define one or more contrasts as a (comma-separated) list.
 -  Specify the gene sets for the gene set analysis with camera. This parameter is only required if `run_camera` is True (see below: 7. Optional rules)
--  Set the maximal number of cores to use for the tools that support multi-threading.
+-  `ncores:` Sets the maximal number of cores to use for the tools that support multi-threading (e.g., FastQC, STAR, Salmon and DRIMSeq). Note that this is separate to the total number of cores that snakemake uses (via `--cores` argument); see [Running the analysis](https://github.com/csoneson/ARMOR/wiki/Running-the-analysis) for more details.
 
 **4.** FASTQ input files
 -  Set the path to a folder containing gzipped FASTQ files
