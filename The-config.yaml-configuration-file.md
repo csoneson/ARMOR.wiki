@@ -22,20 +22,20 @@ Add paths to reference files. Note that you will also have to add desired paths 
 -  `fldMean:`, `fldSD:` Specify the mean and standard deviation of the fragment length (see the [Salmon documentation](https://salmon.readthedocs.io/en/latest/salmon.html#fldmean) for more information). This is only important for single-end libraries. For paired-end libraries, the fragment length distribution will be learned from the data and the specified values will only be used to define the prior distribution. Thus, for paired-end libraries these values can be left to the default values (which are also the Salmon defaults). 
 -  `metatxt:` Specify the path to the metadata file in the requested line (`metatxt: `).
 -  `design:` Specify a design formula, e.g. `"~ 0 + group"`. This formula will be used to fit a model in edgeR, camera and DRIMSeq. It must be a string (enclose in `""`) and the predictors (here `group`) should correspond to column names in the metadata text file. Arbitrary designs are supported. 
--  Define one or more contrasts as a (comma-separated) list.
--  Specify the gene sets for the gene set analysis with camera. This parameter is only required if `run_camera` is True (see below: 7. Optional rules)
+-  `contrast:` Define one or more contrasts as a (comma-separated) list.
+-  `genesets:` Specify the gene sets for the gene set analysis with camera. This parameter is only required if `run_camera` is True (see below: 7. Optional rules)
 -  `ncores:` Sets the maximal number of cores to use for the tools that support multi-threading (e.g., FastQC, STAR, Salmon and DRIMSeq). Note that this is separate to the total number of cores that snakemake uses (via `--cores` argument); see [Running the analysis](https://github.com/csoneson/ARMOR/wiki/Running-the-analysis) for more details.
 
 **4.** FASTQ input files
--  Set the path to a folder containing gzipped FASTQ files
--  Specify the extension distinguishing between the two files of paired-end reads (not required for single-end reads).
--  Specify the file extension (e.g. `fastq`).
+-  `FASTQ:` Set the path to a folder containing gzipped FASTQ files
+-  `fqext1:`, `fqext2:` Specify the extension distinguishing between the two files of paired-end reads (not required for single-end reads).
+-  `fqsuffix:` Specify the file extension (e.g. `fastq`).
 
 **5.** Set the path to the output directory. If you want the output in the directory with your Snakefile, set this to `"."`.
 
 **6.** R setup
--  Specify if  you want to install R and all required packages inside a conda enviroment, set `useCondaR` to "False" if not. See [03 Managing software](https://github.com/csoneson/ARMOR/wiki/03-Managing-software) for more information on using a system R installation. 
-- Specify the `R` binary if you want to use a local R installation (only required if `useCondaR: False`).
+-  `useCondaR:` Specify if  you want to install R and all required packages inside a conda enviroment, set `useCondaR` to "False" if not. See [03 Managing software](https://github.com/csoneson/ARMOR/wiki/03-Managing-software) for more information on using a system R installation. 
+- `Rbin:` Specify the `R` binary if you want to use a local R installation (only required if `useCondaR: False`).
 
 **7.** Optional rules:
 Set any of the following variables to `False` if the corresponding analysis step is not required:
