@@ -62,10 +62,10 @@ Use
 ```
 snakemake -D > summary.txt
 ```
-to generate a detailed summary of your workflow's output files after the run is finished (or to see the status of the output files at ay time), without re-running the workflow. As explained in the [snakemake manual](https://snakemake.readthedocs.io/en/stable/executable.html), the `-D` (or `--detailed-summary`) flag **prints a summary of all files created by the workflow. It has the following columns: filename, modification time, rule version, input file(s), shell command, status, plan.**
+to generate a detailed summary of your workflow's output files after the run is finished (or to see the status of the output files at ay time), without re-running the workflow. As explained in the [snakemake manual](https://snakemake.readthedocs.io/en/stable/executable.html), the `-D` (or `--detailed-summary`) flag **prints a summary of all files created by the workflow. It has the following columns: filename, modification time, rule version, input file(s), shell command, status, plan.** One useful aspect of this is that you can easily retrieve the shell command that was used to generate each output file. 
 
-or use 
+You can also use 
 ```
 snakemake --report report.html
 ```
-to generate a nice visual report of running times and statistics of your run.
+to generate a nice visual report of run times and statistics of your workflow run.
