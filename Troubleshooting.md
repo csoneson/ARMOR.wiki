@@ -4,6 +4,8 @@
 snakemake [--use-conda] checkinputs
 ```
 
+* For help with the software/R installation, please refer to the [Managing software](https://github.com/csoneson/ARMOR/wiki/Managing-software) page.
+
 * If the snakemake error you get (typically starting with `RuleException:
 CalledProcessError in line XXX of /ARMOR/Snakefile:`) points to a `Rmd` file, or to a rule invoking an R script (e.g. edgeR, DRIMseq, tximeta), check the `<output_folder>/Rout/` folder and look at the last `.Rout` or `.txt` file generated.
 
