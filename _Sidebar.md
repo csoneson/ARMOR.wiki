@@ -11,3 +11,4 @@
 10. [Managing multiple projects](https://github.com/csoneson/ARMOR/wiki/Managing-multiple-projects)
 11. [Troubleshooting](https://github.com/csoneson/ARMOR/wiki/Troubleshooting)
 12. [Required resources](https://github.com/csoneson/ARMOR/wiki/Required-resources)
+13. [Citing ARMOR](https://github.com/csoneson/ARMOR/wiki/Citing-ARMOR)
