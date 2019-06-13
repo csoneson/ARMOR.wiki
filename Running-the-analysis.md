@@ -14,7 +14,7 @@ If you want to run a specific rule, just do
  
 ```snakemake --use-conda <ruleName>```
 
-# Parallel computing
+### Parallel computing
 If you want to use multiple cores, use
 
 ```snakemake --use-conda --cores 12```
