@@ -10,9 +10,14 @@ If all the paths and individual configurations are defined in the `config.yaml` 
 
 Snakemake will create a `conda` environment from the `envs/environment.yaml` file and it will activate the environment before executing all rules with the `conda` directive. If you are an experienced `conda` user, you can specify a different environment for each rule within the `Snakefile`, and the correct environment will be activated.
 
-If you want to use multiple cores, just do
+If you want to use multiple cores, use
 
 ```snakemake --use-conda --cores 12```
+
+This sets the total number of CPU cores used to run the entire workflow. By default, it uses only 1 CPU core.
+
+This is different than setting `ncores: 12`. For example, if I set in the `config.yaml` `ncores: 2`, I would be running 6 instances of the multi-threading rules (FastQC, STAR, Salmon and DRIMSeq) in parallel, but each instance will be using 2 cores. You can look at an example [here](https://snakemake.readthedocs.io/en/stable/tutorial/advanced.html) for more details.
+
 
 If you want to run a specific rule, just do
  
