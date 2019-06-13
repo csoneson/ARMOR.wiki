@@ -16,7 +16,7 @@ If you want to use multiple cores, use
 
 This sets the total number of CPU cores used to run the entire workflow. By default, it uses only 1 CPU core.
 
-This is different than setting `ncores: 12` in the `config.yaml`. For example, if I set `ncores: 2`, I would be running 6 instances of the multi-threading rules (FastQC, STAR, Salmon and DRIMSeq) in parallel, but each instance will be using 2 cores (thanks @matrs for the clarification). 
+This is different than setting the `ncores:` in the `config.yaml`. For example, if I set `ncores: 2`, I would be running 6 jobs in parallel for the multi-threading rules (FastQC, STAR, Salmon and DRIMSeq), but each job will be using 2 cores (thanks @matrs for the clarification). This means that `ncores` has to be smaller (or equal) than `--cores`.
 
 You can look at an example [here](https://snakemake.readthedocs.io/en/stable/tutorial/advanced.html) for more details.
 
