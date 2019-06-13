@@ -19,9 +19,9 @@ If you want to use multiple cores, use
 
 ```snakemake --use-conda --cores 12```
 
-This sets the total number of CPU cores used to run the entire workflow. By default, it uses only 1 CPU core.
+This sets the maximum number of CPU cores used simultaneously when running the workflow. By default, it uses only 1 CPU core.
 
-This is different than setting the `ncores` in the `config.yaml`. For example, if I set `ncores: 2`, I would be running 6 jobs in parallel for the multi-threading rules (FastQC, STAR, Salmon and DRIMSeq), but each job will use 2 cores (thanks @matrs for the clarification). This means that `ncores` has to be smaller (or equal) than `--cores`.
+Note that setting `--cores` when calling `snakemake` is different from setting the `ncores` parameter in the `config.yaml` file. The latter sets the number of cores used by a single job. If this number is lower than the number provided to `--cores`, several jobs can be executed in parallel. For example, if we set `ncores: 2` in the configuration file, and run the workflow with `--cores 12`, Snakemake will run 6 jobs in parallel for the multi-threaded rules (FastQC, STAR, Salmon and DRIMSeq), with each job using 2 cores (thanks @matrs for suggesting this clarification). 
 
 You can look at an example [here](https://snakemake.readthedocs.io/en/stable/tutorial/advanced.html) for more details.
 
