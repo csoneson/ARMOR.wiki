@@ -1,4 +1,4 @@
-![](https://github.com/csoneson/ARMOR/img/benchmark_summary.png)
+![](https://github.com/csoneson/ARMOR/blob/master/img/benchmark_summary.png)
 
 The required resources for the generation of each output file (grouped by the Snakemake rule) in the real data walk-through, as reported by the benchmarking directive of Snakemake. The four different panels show the read and written bytes (in MB), the memory usage (in MB) and the run time (in seconds). RSS = Resident Set Size. IO = Input/Output.
 
