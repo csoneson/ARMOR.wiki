@@ -63,6 +63,8 @@ snakemake --use-conda -R `snakemake --list-params-changes`
 
 `--list-params-changes` will list the files that use any of the updated parameters, and `-R` will force their regeneration. See [here](https://snakemake.readthedocs.io/en/stable/project_info/faq.html#how-do-i-trigger-re-runs-for-rules-with-updated-code-or-parameters) for more details.
 
+However, if you want to re-execute the entire pipeline with an updated version of ARMOR and/or conda, we recommend starting a new analysis. Simply put, **do not update ARMOR in the middle of an analysis**.
+
 ## Get a nice summary of your workflow run 
 
 Use 
