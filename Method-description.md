@@ -7,7 +7,7 @@ Dobin A, Davis CA, Schlesinger F, Drenkow J, Zaleski C, Jha S, Batut P, Chaisson
 
 Ewels P, Magnusson M, Lundin S, Käller M: MultiQC: summarize analysis results for multiple tools and samples in a single report. Bioinformatics 32(19):3047-3048 (2016).
 
-Love MI, Soneson C, Hickey PF, Johnson LK, Pierce NT, Shepherd L, Morgan M, Patro R: Tximeta: reference sequence checksums for provenance identification in RNA-seq. bioRxiv doi:10.1101/777888 (2019).
+Love MI, Soneson C, Hickey PF, Johnson LK, Pierce NT, Shepherd L, Morgan M, Patro R: Tximeta: reference sequence checksums for provenance identification in RNA-seq. PLoS Comput Biol 16(2): e1007664 (2020).
 
 Lun AT, Chen Y, Smyth GK: It's DE-licious: A Recipe for Differential Expression Analyses of RNA-seq Experiments Using Quasi-Likelihood Methods in edgeR. Methods Mol Biol 1418:391-416 (2016).
 
@@ -15,7 +15,7 @@ Nowicka M, Robinson MD: DRIMSeq: a Dirichlet-multinomial framework for multivari
 
 Patro R, Duggal G, Love MI, Irizarry RA, Kingsford C: Salmon provides fast and bias-aware quantification of transcript expression. Nature Methods 14:417–419 (2017).
 
-Ritchie ME, Phipson B, Wu D, Hu Y, Law CW, Shi W, Smyth GK: limma powers differential expression analyses for RNA-sequencing and microarray studies. Nucleic Acids Research 43(7):e47 (2015).
+Ritchie ME, Phipson B, Wu D, Hu Y, Law CW, Shi W, Smyth GK: limma powers differential expression analyses for RNA-sequencing and microarray studies. Nucleic Acids Res 43(7):e47 (2015).
 
 Robinson MD, McCarthy DJ, Smyth GK: edgeR: a Bioconductor package for differential expression analysis of digital gene expression data. Bioinformatics 26(1):139-140 (2010).
 
