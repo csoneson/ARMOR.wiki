@@ -90,6 +90,7 @@ You also need to make sure that all necessary R packages are installed. The work
 - [msigdbr](https://cran.r-project.org/web/packages/msigdbr/index.html)
 - [SummarizedExperiment](http://bioconductor.org/packages/SummarizedExperiment/)
 - [SingleCellExperiment](http://bioconductor.org/packages/SingleCellExperiment/)
+- [rmarkdown](https://cran.r-project.org/web/packages/rmarkdown/index.html)
 - [DRIMSeq](http://bioconductor.org/packages/DRIMSeq/) (optional)
 
 This list of software and packages can also be found at [envs/environment.yaml](https://github.com/csoneson/ARMOR/blob/master/envs/environment.yaml) and [scripts/install_pkgs.R](https://github.com/csoneson/ARMOR/blob/master/scripts/install_pkgs.R), respectively.
