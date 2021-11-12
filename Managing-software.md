@@ -21,7 +21,7 @@ We recommend to install all software including R and the required R packages wit
 
 The `setup` Snakemake rule can be used to create the required `conda` environments and install the necessary R packages:
 
-```snakemake --use-conda setup```
+```snakemake --use-conda setup --cores 1```
 
 ### 1b. Using a system R installation
 
@@ -29,7 +29,7 @@ You can use your system R installation (see below) and still manage all other so
 
 Then, you can create the `conda` environment and install the required software and R packages with 
 
-```snakemake --use-conda setup```
+```snakemake --use-conda setup --cores 1```
 
 ## 2. Manually creating a `conda` environment
 
