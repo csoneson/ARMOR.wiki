@@ -4,11 +4,11 @@ The design matrix and contrast matrix used in the data analysis [`edgeR_dge.Rmd`
 
 You can view the created design and contrast matrix with
 
-```snakemake --use-conda checkinputs```
+```snakemake --use-conda checkinputs --cores 1```
 
 You can test your conda and R configuration immediately by running the workflow on the example data with
 
-```snakemake --use-conda```
+```snakemake --use-conda --cores 1```
 
 If you have all the software in your path or you want to use a manually created conda environment + system R installation, run the workflow with
 
