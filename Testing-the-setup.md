@@ -12,7 +12,7 @@ You can test your conda and R configuration immediately by running the workflow 
 
 If you have all the software in your path or you want to use a manually created conda environment + system R installation, run the workflow with
 
-```snakemake```
+```snakemake --cores 1```
 
 See [Managing-software](https://github.com/csoneson/ARMOR/wiki/Managing-software) for an explanation of the three different ways to manage the software.
 
