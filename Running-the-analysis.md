@@ -6,13 +6,13 @@ It might be useful to have a look at what will happen if you start the ARMOR wor
 
 If all the paths and individual configurations are defined in the `config.yaml` file (see [configuration](https://github.com/csoneson/ARMOR/wiki/02-The-config.yaml-configuration-file)) and `conda` is available (see [managing software](https://github.com/csoneson/ARMOR/wiki/Managing-software)), the workflow can be run from the command line with
 
-```snakemake --use-conda```
+```snakemake --use-conda --cores 1```
 
 Snakemake will create a `conda` environment from the `envs/environment.yaml` file and it will activate the environment before executing all rules with the `conda` directive. If you are an experienced `conda` user, you can specify a different environment for each rule within the `Snakefile`, and the correct environment will be activated.
 
 If you want to run a specific rule, just do
  
-```snakemake --use-conda <ruleName>```
+```snakemake --use-conda --cores 1 <ruleName>```
 
 ### Parallel computing
 If you want to use multiple cores, use
@@ -29,7 +29,7 @@ You can look at an example [here](https://snakemake.readthedocs.io/en/stable/tut
 
 First make sure the paths to all your input files are specified correctly in the `config.yaml` (see [here](https://github.com/csoneson/ARMOR/wiki/The-config.yaml-configuration-file)). Relative paths will be interpreted relative to the `Snakefile` directory! To run the workflow outside of the folder containing the `Snakefile` (and all the scripts), specify the `Snakefile` path, and the path to the folder containing this file 
 
-```snakemake --use-conda -s <path-to-Snakefile> -d <workdir>```
+```snakemake --use-conda --cores 1 -s <path-to-Snakefile> -d <workdir>```
 
 Where `workdir` is the directory of the `Snakefile`.
 
@@ -37,7 +37,7 @@ Where `workdir` is the directory of the `Snakefile`.
 
 If you want to use a `config.yaml` file that is not located in the `Snakefile` directory, you can specify it with the `--configfile` parameter. Run the workflow from the `Snakefile` directory with
 
-```snakemake --use-conda --configfile <path-to-config.yaml>```
+```snakemake --use-conda --cores 1 --configfile <path-to-config.yaml>```
 
 Or see above for how to run the workflow from an arbitrary directory.
 
@@ -49,7 +49,7 @@ After setting up your `conda` environment and system R installation (**read firs
 
 In case you have all the necessary software in your path (see [here](https://github.com/csoneson/ARMOR/wiki/Managing-software)) and you don't want to use `conda`, simply run the workflow without the `--use-conda` parameter:
 
-```snakemake```.
+```snakemake --cores 1```.
 
 **Summary:** If you do not want to use conda to manage your software (i.e. run-mode 2 and 3 of [Managing software](https://github.com/csoneson/ARMOR/wiki/Managing-software), simply omit the `--use-conda` parameter from the example commands.
 
@@ -58,7 +58,7 @@ In case you have all the necessary software in your path (see [here](https://git
 If invoked as described above, `snakemake` will execute a rule if the output is out-of-date with respect to the input, as determined by the time stamps of the corresponding files. In order to force re-execution in cases where the parameters (defined in the `config.yaml` file) have changed, call `snakemake` as:
 
 ```
-snakemake --use-conda -R `snakemake --list-params-changes`
+snakemake --use-conda --cores 1 -R `snakemake --list-params-changes`
 ```
 
 `--list-params-changes` will list the files that use any of the updated parameters, and `-R` will force their regeneration. See [here](https://snakemake.readthedocs.io/en/stable/project_info/faq.html#how-do-i-trigger-re-runs-for-rules-with-updated-code-or-parameters) for more details.
@@ -69,12 +69,12 @@ However, if you want to re-execute the entire pipeline with an updated version o
 
 Use 
 ```
-snakemake -D > summary.txt
+snakemake --cores 1 -D > summary.txt
 ```
 to generate a detailed summary of your workflow's output files after the run is finished (or to see the status of the output files at ay time), without re-running the workflow. As explained in the [snakemake manual](https://snakemake.readthedocs.io/en/stable/executable.html), the `-D` (or `--detailed-summary`) flag **prints a summary of all files created by the workflow. It has the following columns: filename, modification time, rule version, input file(s), shell command, status, plan.** One useful aspect of this is that you can easily retrieve the shell command that was used to generate each output file. 
 
 You can also use 
 ```
-snakemake --report report.html
+snakemake --cores 1 --report report.html
 ```
 to generate a nice visual report of run times and statistics of your workflow run.
