@@ -13,7 +13,7 @@ Assuming that snakemake and conda are installed (see above), here is how to quic
 
    ```
    git clone https://github.com/csoneson/ARMOR.git
-   cd ARMOR && snakemake --use-conda --cores 2
+   cd ARMOR && snakemake --use-conda --cores 1
    ```
 This will clone the ARMOR repository to your computer, create conda environments with the required software and R packages installed and run the workflow on the small example dataset that we provide.
 
