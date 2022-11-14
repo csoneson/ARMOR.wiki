@@ -1,7 +1,7 @@
 * To check for errors in your inputs and parameter specifications, run 
 
 ```
-snakemake [--use-conda] checkinputs
+snakemake [--use-conda] --cores 1 checkinputs
 ```
 
 * For help with the software/R installation, please refer to the [Managing software](https://github.com/csoneson/ARMOR/wiki/Managing-software) page.
