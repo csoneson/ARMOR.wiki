@@ -26,7 +26,7 @@ The user can also turn off the geneset analyses by setting `run_camera: False` i
 ARMOR provides the `checkinputs` rule, which will let you check that the specified design matrix and contrasts are valid before running the statistical analysis. The rule will parse the design and contrast specifications in the `config.yaml` file together with the `metadata` file and print out the resulting design and contrast matrices to your console. To run, simply type 
 
 ```
-snakemake --use-conda checkinputs
+snakemake --use-conda --cores 1 checkinputs
 ```
 
 (or exclude `--use-conda` if you are managing the software separately). Note that the target will not be considered out-of-date unless the `config.yaml` or `metadata` files changed, but you can force snakemake to execute the rule by adding `-f` to the call. 
